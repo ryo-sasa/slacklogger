@@ -1,0 +1,16 @@
+# Secret-free PostgreSQL 17/pg_tde D0 lab settings. Apply manually to the
+# isolated lab cluster only; this fragment does not create or alter a cluster.
+
+listen_addresses = '127.0.0.1'
+port = 55433
+max_connections = 20
+shared_buffers = '128MB'
+password_encryption = 'scram-sha-256'
+log_statement = 'none'
+log_min_error_statement = 'panic'
+log_parameter_max_length = 0
+log_parameter_max_length_on_error = 0
+shared_preload_libraries = 'pg_tde'
+default_table_access_method = 'tde_heap'
+pg_tde.enforce_encryption = on
+pg_tde.wal_encrypt = on

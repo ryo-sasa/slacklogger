@@ -1,0 +1,61 @@
+# Uninstalled, unenabled prototype. Replace @SNAPSHOT@ only after the dedicated
+# synthetic source/runtime, private network namespace and CLI are reviewed.
+# See docs/collector-service.md. Never point this unit at the normal checkout.
+[Unit]
+Description=SlackLogger D0 synthetic collector (isolated prototype)
+After=network.target
+StartLimitIntervalSec=30min
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=slackdev
+Group=slackdev
+WorkingDirectory=/home/slackdev/projects/slacklogger-isolated-collector-d0-synthetic-@SNAPSHOT@
+NetworkNamespacePath=/home/slackdev/slacklogger-runtime-collector-d0-synthetic-@SNAPSHOT@/netns/collector
+ExecStart=/usr/bin/bash /home/slackdev/projects/slacklogger-isolated-collector-d0-synthetic-@SNAPSHOT@/scripts/dev-slack-collect.sh --profile /home/slackdev/slacklogger-runtime-collector-d0-synthetic-@SNAPSHOT@/config/collector.conf --run
+Restart=on-failure
+RestartSec=60s
+# Wrapper configuration rejection is not retryable. Runtime failures retain
+# their nonzero exit status and are bounded by the start limit above.
+RestartPreventExitStatus=78
+TimeoutStartSec=30s
+TimeoutStopSec=30s
+KillSignal=SIGTERM
+KillMode=control-group
+OOMPolicy=stop
+MemoryMax=512M
+MemorySwapMax=0
+CPUQuota=100%
+TasksMax=128
+LimitNOFILE=4096
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictSUIDSGID=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+InaccessiblePaths=-/srv/slacklogger/dev -/home/slackdev/projects/slacklogger
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=slacklogger-collector-d0-synthetic
+
+# Deliberately no [Install], API/embedding/DB dependency or boot enablement.
+# Existing install/start/stop scripts do not own this unit.

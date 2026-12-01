@@ -1,0 +1,12 @@
+{
+  "name": "slacklogger-cloudflare-edge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "test": "node --test worker.test.mjs",
+    "wrangler": "wrangler"
+  },
+  "devDependencies": { "wrangler": "4.153.0" }
+}

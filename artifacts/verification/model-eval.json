@@ -1,0 +1,229 @@
+{
+  "messages": 20,
+  "queries": 10,
+  "top_k": 5,
+  "hit_rate": 1.0,
+  "mrr": 1.0,
+  "results": [
+    {
+      "query_id": "semantic-query-01",
+      "expected_ids": [
+        "semantic-msg-01",
+        "semantic-msg-02"
+      ],
+      "top_ids": [
+        "semantic-msg-01",
+        "semantic-msg-02",
+        "semantic-msg-13",
+        "semantic-msg-03",
+        "semantic-msg-04"
+      ],
+      "top_scores": [
+        0.904787,
+        0.86865,
+        0.84054,
+        0.829658,
+        0.829533
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-02",
+      "expected_ids": [
+        "semantic-msg-03",
+        "semantic-msg-04"
+      ],
+      "top_ids": [
+        "semantic-msg-03",
+        "semantic-msg-01",
+        "semantic-msg-05",
+        "semantic-msg-04",
+        "semantic-msg-19"
+      ],
+      "top_scores": [
+        0.886304,
+        0.844871,
+        0.832285,
+        0.830769,
+        0.82872
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-03",
+      "expected_ids": [
+        "semantic-msg-05",
+        "semantic-msg-06"
+      ],
+      "top_ids": [
+        "semantic-msg-05",
+        "semantic-msg-06",
+        "semantic-msg-07",
+        "semantic-msg-03",
+        "semantic-msg-01"
+      ],
+      "top_scores": [
+        0.900943,
+        0.880673,
+        0.853983,
+        0.837736,
+        0.832499
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-04",
+      "expected_ids": [
+        "semantic-msg-07",
+        "semantic-msg-08"
+      ],
+      "top_ids": [
+        "semantic-msg-07",
+        "semantic-msg-08",
+        "semantic-msg-05",
+        "semantic-msg-06",
+        "semantic-msg-03"
+      ],
+      "top_scores": [
+        0.908808,
+        0.833606,
+        0.832206,
+        0.813731,
+        0.809727
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-05",
+      "expected_ids": [
+        "semantic-msg-09",
+        "semantic-msg-10"
+      ],
+      "top_ids": [
+        "semantic-msg-09",
+        "semantic-msg-10",
+        "semantic-msg-14",
+        "semantic-msg-01",
+        "semantic-msg-17"
+      ],
+      "top_scores": [
+        0.890499,
+        0.872636,
+        0.821046,
+        0.810897,
+        0.808835
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-06",
+      "expected_ids": [
+        "semantic-msg-11",
+        "semantic-msg-12"
+      ],
+      "top_ids": [
+        "semantic-msg-11",
+        "semantic-msg-12",
+        "semantic-msg-04",
+        "semantic-msg-10",
+        "semantic-msg-02"
+      ],
+      "top_scores": [
+        0.875733,
+        0.836577,
+        0.829742,
+        0.826975,
+        0.823998
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-07",
+      "expected_ids": [
+        "semantic-msg-13",
+        "semantic-msg-14"
+      ],
+      "top_ids": [
+        "semantic-msg-13",
+        "semantic-msg-14",
+        "semantic-msg-02",
+        "semantic-msg-01",
+        "semantic-msg-12"
+      ],
+      "top_scores": [
+        0.865188,
+        0.856655,
+        0.837597,
+        0.824712,
+        0.814792
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-08",
+      "expected_ids": [
+        "semantic-msg-15",
+        "semantic-msg-16"
+      ],
+      "top_ids": [
+        "semantic-msg-15",
+        "semantic-msg-16",
+        "semantic-msg-14",
+        "semantic-msg-06",
+        "semantic-msg-02"
+      ],
+      "top_scores": [
+        0.857042,
+        0.843588,
+        0.810921,
+        0.805297,
+        0.796939
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-09",
+      "expected_ids": [
+        "semantic-msg-17",
+        "semantic-msg-18"
+      ],
+      "top_ids": [
+        "semantic-msg-17",
+        "semantic-msg-18",
+        "semantic-msg-07",
+        "semantic-msg-16",
+        "semantic-msg-14"
+      ],
+      "top_scores": [
+        0.858461,
+        0.842219,
+        0.796236,
+        0.79391,
+        0.792291
+      ],
+      "first_expected_rank": 1
+    },
+    {
+      "query_id": "semantic-query-10",
+      "expected_ids": [
+        "semantic-msg-19",
+        "semantic-msg-20"
+      ],
+      "top_ids": [
+        "semantic-msg-19",
+        "semantic-msg-09",
+        "semantic-msg-20",
+        "semantic-msg-10",
+        "semantic-msg-01"
+      ],
+      "top_scores": [
+        0.872688,
+        0.849919,
+        0.827788,
+        0.821634,
+        0.8166
+      ],
+      "first_expected_rank": 1
+    }
+  ]
+}

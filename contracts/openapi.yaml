@@ -1,0 +1,658 @@
+openapi: 3.1.0
+info:
+  title: SlackLogger Archive API
+  version: 1.0.0
+  description: >-
+    Read-only, authorization-checked archive API. Every /api/v1 operation
+    authenticates the opaque bearer session again for that request. The API
+    never trusts a user or permission supplied in a request header.
+servers:
+  - url: /
+    description: Loopback development server
+tags:
+  - name: archive
+  - name: management
+paths:
+  /api/v1/me:
+    get:
+      tags: [archive]
+      operationId: getMe
+      security: [{BearerAuth: []}]
+      responses:
+        '200':
+          description: >-
+            Authenticated principal and the workspaces that currently contain
+            at least one visible collected channel. The server returns a
+            bounded set of at most 200 workspaces; if the authorized set is
+            larger it returns archive_unavailable instead of silently
+            truncating the response.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/MeResponse'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/channels:
+    get:
+      tags: [archive]
+      operationId: listChannels
+      security: [{BearerAuth: []}]
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {$ref: '#/components/parameters/Limit'}
+        - {$ref: '#/components/parameters/Cursor'}
+      responses:
+        '200':
+          description: Channels visible to the authenticated principal.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChannelPage'
+        '400': {$ref: '#/components/responses/InvalidQuery'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/channels/{channel_id}/messages:
+    get:
+      tags: [archive]
+      operationId: listMessages
+      security: [{BearerAuth: []}]
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {$ref: '#/components/parameters/ChannelId'}
+        - {$ref: '#/components/parameters/Limit'}
+        - {$ref: '#/components/parameters/Cursor'}
+      responses:
+        '200':
+          description: Top-level timeline messages visible to the principal.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MessagePage'
+        '400': {$ref: '#/components/responses/InvalidQuery'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '409': {$ref: '#/components/responses/CursorStale'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/messages/{message_id}:
+    get:
+      tags: [archive]
+      operationId: getMessage
+      security: [{BearerAuth: []}]
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {$ref: '#/components/parameters/MessageId'}
+      responses:
+        '200':
+          description: A visible message.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Message'}
+        '400': {$ref: '#/components/responses/InvalidQuery'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/messages/{message_id}/thread:
+    get:
+      tags: [archive]
+      operationId: getThread
+      security: [{BearerAuth: []}]
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {$ref: '#/components/parameters/MessageId'}
+        - {$ref: '#/components/parameters/Limit'}
+        - {$ref: '#/components/parameters/Cursor'}
+      responses:
+        '200':
+          description: Parent and visible replies. The parent can be missing.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ThreadResponse'}
+        '400': {$ref: '#/components/responses/InvalidQuery'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '409': {$ref: '#/components/responses/CursorStale'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/search:
+    post:
+      tags: [archive]
+      operationId: searchMessages
+      security: [{BearerAuth: []}]
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/SearchRequest'}
+            example:
+              query: 勤務時間の変更手続き
+              mode: literal
+              channel_ids: []
+              sender_ids: []
+              from: null
+              to: null
+              limit: 20
+              cursor: null
+      responses:
+        '200':
+          description: Search results limited to authorized channels.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/SearchResponse'}
+        '400':
+          description: Malformed JSON, invalid query, or unsupported mode.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+              examples:
+                unsupportedMode:
+                  value:
+                    error:
+                      code: unsupported_mode
+                      message: 入力値が不正です。
+                      request_id: 00000000-0000-4000-8000-000000000000
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '409': {$ref: '#/components/responses/CursorStale'}
+        '413': {$ref: '#/components/responses/RequestTooLarge'}
+        '503':
+          description: Archive or semantic provider is unavailable.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+              examples:
+                semanticUnavailable:
+                  value:
+                    error:
+                      code: semantic_unavailable
+                      message: 意味検索は現在利用できません。
+                      request_id: 00000000-0000-4000-8000-000000000000
+
+  /api/v1/workspaces/{workspace_id}/files/{file_id}/content:
+    get:
+      tags: [archive]
+      operationId: getFileContent
+      security: [{BrowserSession: []}, {BearerAuth: []}]
+      description: >-
+        Authorization of the message that shows the file, and the released
+        ledger row of the stored object, are checked before and after the
+        object is read. Direct paths, URLs and object locators are never
+        accepted.
+
+        The browser service (cookie session) serves this route only when its
+        attachment settings exist. It accepts Sec-Fetch-Site same-origin, none
+        or no header, refuses HEAD and query parameters, ignores Range, and
+        writes one delivery log row for every authorized or refused request
+        before any content is returned. Content up to 32 MiB is verified whole
+        before the response starts. Larger content is streamed: the ciphertext
+        is verified first, the session and the permission are checked again
+        every 30 seconds, and the last chunk is sent only after the plaintext
+        matched, so a failed download ends short of Content-Length.
+
+        The legacy bearer router serves only synthetic D0 objects of at most
+        1 MiB with the fixed name attachment.bin.
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {$ref: '#/components/parameters/FileId'}
+      responses:
+        '200':
+          description: Authorized and verified file bytes.
+          headers:
+            X-Request-ID:
+              description: Correlation ID shared with any JSON error envelope.
+              schema: {type: string, format: uuid}
+            Content-Disposition:
+              description: >-
+                inline only for a stored PNG, JPEG, GIF or WebP of at most
+                8 MiB that Slack also reported as an image, otherwise
+                attachment. The file name has no control or direction
+                characters or path separators and is at most 200 bytes, with
+                an ASCII filename and a UTF-8 filename*.
+              schema: {type: string}
+            Content-Security-Policy:
+              schema: {type: string, const: "default-src 'none'; sandbox"}
+            Cross-Origin-Resource-Policy:
+              schema: {type: string, const: same-origin}
+            X-Content-Type-Options:
+              description: Prevent MIME sniffing by clients.
+              schema: {type: string, const: nosniff}
+            Cache-Control:
+              description: Attachments are not cacheable.
+              schema: {type: string, const: no-store}
+            Content-Length:
+              description: Exact byte count of the stored content.
+              schema: {type: integer, format: int64, minimum: 0, maximum: 4294967296}
+          content:
+            application/octet-stream:
+              schema: {type: string, format: binary}
+            image/png: {schema: {type: string, format: binary}}
+            image/jpeg: {schema: {type: string, format: binary}}
+            image/gif: {schema: {type: string, format: binary}}
+            image/webp: {schema: {type: string, format: binary}}
+        '400': {$ref: '#/components/responses/InvalidQuery'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '405':
+          description: HEAD and other methods.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+        '503':
+          description: >-
+            attachment_unavailable when the file cannot be served,
+            attachment_busy when every download slot stayed in use, or
+            archive_unavailable, including when the delivery log cannot be
+            written.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+
+  /api/v1/workspaces/{workspace_id}/mentions:
+    get:
+      tags: [archive]
+      operationId: getMentionOverview
+      security: [{BrowserSession: []}]
+      description: >-
+        Only for the listed viewers; anyone else gets the same 404 as an unknown
+        route. One row per mentioned person, with totals. Counts cover every collected channel, including channels the
+        viewer is not in; those carry their name only, without a channel ID or a
+        message ID. No message text is returned. See docs/mention-stats.md.
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {name: from, in: query, required: true, description: 'UTC, YYYY-MM-DDTHH:MM:SS.ffffffZ, included.', schema: {type: string}}
+        - {name: to, in: query, required: true, description: 'Excluded; at most 1830 days after from.', schema: {type: string}}
+      responses:
+        '200':
+          description: Mention counts for the period.
+          content:
+            application/json:
+              schema: {type: object}
+        '400': {description: Invalid period or user ID., content: {application/json: {schema: {$ref: '#/components/schemas/ErrorEnvelope'}}}}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/mentions/{user_id}:
+    get:
+      tags: [archive]
+      operationId: getMentionDetail
+      security: [{BrowserSession: []}]
+      description: >-
+        Only for the listed viewers; anyone else gets the same 404 as an unknown
+        route. One person's weekly trend, channels and unanswered mentions. Counts cover every collected channel, including channels the
+        viewer is not in; those carry their name only, without a channel ID or a
+        message ID. No message text is returned. See docs/mention-stats.md.
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+        - {name: user_id, in: path, required: true, schema: {type: string, pattern: '^[UW][A-Z0-9]{8,20}$'}}
+        - {name: from, in: query, required: true, description: 'UTC, YYYY-MM-DDTHH:MM:SS.ffffffZ, included.', schema: {type: string}}
+        - {name: to, in: query, required: true, description: 'Excluded; at most 1830 days after from.', schema: {type: string}}
+      responses:
+        '200':
+          description: Mention counts for the period.
+          content:
+            application/json:
+              schema: {type: object}
+        '400': {description: Invalid period or user ID., content: {application/json: {schema: {$ref: '#/components/schemas/ErrorEnvelope'}}}}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /api/v1/workspaces/{workspace_id}/status:
+    get:
+      tags: [archive]
+      operationId: getStatus
+      security: [{BearerAuth: []}]
+      parameters:
+        - {$ref: '#/components/parameters/WorkspaceId'}
+      responses:
+        '200':
+          description: Status for the authenticated principal's visible scope.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ArchiveStatus'}
+        '400': {$ref: '#/components/responses/InvalidQuery'}
+        '401': {$ref: '#/components/responses/AuthenticationRequired'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/ResourceNotFound'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+  /internal/health/live:
+    get:
+      tags: [management]
+      operationId: healthLive
+      description: Process liveness. The server must bind this management path to loopback.
+      responses:
+        '200':
+          description: Process is running.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Health'}
+
+  /internal/health/ready:
+    get:
+      tags: [management]
+      operationId: healthReady
+      description: Database/schema readiness. The server must bind this path to loopback.
+      responses:
+        '200':
+          description: Dependencies are ready.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Health'}
+        '503': {$ref: '#/components/responses/ArchiveUnavailable'}
+
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: opaque session token
+      description: >-
+        A short-lived opaque session token. It is verified against the server
+        session store on every request.
+    BrowserSession:
+      type: apiKey
+      in: cookie
+      name: __Host-slacklogger-session
+      description: The browser service session, verified on every request.
+  parameters:
+    WorkspaceId:
+      name: workspace_id
+      in: path
+      required: true
+      schema: {type: string, format: uuid}
+    ChannelId:
+      name: channel_id
+      in: path
+      required: true
+      schema: {type: string, format: uuid}
+    MessageId:
+      name: message_id
+      in: path
+      required: true
+      schema: {type: string, format: uuid}
+    FileId:
+      name: file_id
+      in: path
+      required: true
+      schema: {type: string, format: uuid}
+    Limit:
+      name: limit
+      in: query
+      required: false
+      description: Page size. Defaults to 50 and is capped at 200.
+      schema: {type: integer, format: int32, minimum: 1, maximum: 200, default: 50}
+    Cursor:
+      name: cursor
+      in: query
+      required: false
+      description: Opaque, signed cursor bound to principal, resource and policy version.
+      schema: {type: string}
+  responses:
+    InvalidQuery:
+      description: Input or cursor is invalid.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+    AuthenticationRequired:
+      description: Missing, malformed, expired, or disabled bearer session.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+    Forbidden:
+      description: The operation is not permitted for this principal.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+    RequestTooLarge:
+      description: Request body exceeds the server limit.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+    ResourceNotFound:
+      description: Resource is absent or not visible to this principal.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+    CursorStale:
+      description: Cursor was invalidated by an authorization or policy change.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+    ArchiveUnavailable:
+      description: Archive, database, key, or content provider is unavailable.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/ErrorEnvelope'}
+  schemas:
+    ErrorEnvelope:
+      type: object
+      required: [error]
+      additionalProperties: false
+      properties:
+        error:
+          type: object
+          required: [code, message, request_id]
+          additionalProperties: false
+          properties:
+            code: {type: string}
+            message: {type: string}
+            request_id: {type: string, format: uuid}
+    Principal:
+      type: object
+      required: [id, display_name]
+      additionalProperties: false
+      properties:
+        id: {type: string, format: uuid}
+        display_name: {type: string}
+    MeResponse:
+      type: object
+      required: [id, display_name, workspaces]
+      additionalProperties: false
+      properties:
+        id: {type: string, format: uuid}
+        display_name: {type: string}
+        mention_stats:
+          type: boolean
+          description: Present and true only for a listed viewer of the mention statistics.
+        workspaces:
+          type: array
+          maxItems: 200
+          items: {$ref: '#/components/schemas/WorkspaceSummary'}
+    WorkspaceSummary:
+      type: object
+      required: [id, display_name]
+      additionalProperties: false
+      properties:
+        id: {type: string, format: uuid}
+        display_name: {type: string}
+    PageInfo:
+      type: object
+      required: [next_cursor]
+      additionalProperties: false
+      properties:
+        next_cursor: {type: [string, 'null']}
+    Channel:
+      type: object
+      required: [id, workspace_id, slack_channel_id, name, kind]
+      additionalProperties: false
+      properties:
+        id: {type: string, format: uuid}
+        workspace_id: {type: string, format: uuid}
+        slack_channel_id: {type: string}
+        name: {type: string}
+        kind: {type: string}
+    ChannelPage:
+      type: object
+      required: [items, next_cursor]
+      properties:
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/Channel'}
+        next_cursor: {type: [string, 'null']}
+    MessagePage:
+      type: object
+      required: [items, next_cursor]
+      properties:
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/Message'}
+        next_cursor: {type: [string, 'null']}
+    MessageSource:
+      type: object
+      required: [team_id, channel_id, ts]
+      additionalProperties: false
+      properties:
+        team_id: {type: string}
+        channel_id: {type: string}
+        ts: {type: string, pattern: '^(0|[1-9][0-9]*)\.[0-9]{6}$'}
+        thread_ts: {type: [string, 'null']}
+    Author:
+      type: object
+      required: [slack_user_id, display_name]
+      additionalProperties: false
+      properties:
+        slack_user_id: {type: string}
+        display_name: {type: [string, 'null']}
+    MessageBody:
+      type: object
+      required: [text, format]
+      additionalProperties: false
+      properties:
+        text: {type: string}
+        format: {type: string}
+    ThreadInfo:
+      type: object
+      required: [parent_missing, stored_reply_count]
+      additionalProperties: false
+      properties:
+        parent_missing: {type: boolean}
+        stored_reply_count: {type: integer, format: int64, minimum: 0}
+    FileMetadata:
+      type: object
+      required: [id, name, mime_type, size, state, delivery]
+      additionalProperties: false
+      properties:
+        id: {type: string, format: uuid}
+        name: {type: string}
+        mime_type: {type: [string, 'null']}
+        size: {type: [integer, 'null'], format: int64, minimum: 0}
+        state: {type: string}
+        delivery:
+          type: string
+          enum: [none, inline, download]
+          description: none when no stored content can be served.
+        unavailable_reason:
+          type: string
+          enum: [too_large, size_mismatch, html_page, not_found, non_slack_host, no_url, empty_body, other]
+          description: Only on a failed file, why Slack content could not be stored.
+    Message:
+      type: object
+      required: [id, workspace_id, channel_id, source, author, body, thread, files, state, content_version]
+      additionalProperties: false
+      properties:
+        id: {type: string, format: uuid}
+        workspace_id: {type: string, format: uuid}
+        channel_id: {type: string, format: uuid}
+        source: {$ref: '#/components/schemas/MessageSource'}
+        author: {$ref: '#/components/schemas/Author'}
+        body: {$ref: '#/components/schemas/MessageBody'}
+        thread: {$ref: '#/components/schemas/ThreadInfo'}
+        files:
+          type: array
+          items: {$ref: '#/components/schemas/FileMetadata'}
+        reactions:
+          description: Omitted when the message has none. Names of the users are in the response's user_names.
+          type: array
+          items: {$ref: '#/components/schemas/Reaction'}
+        state: {type: string}
+        content_version: {type: string}
+    Reaction:
+      type: object
+      required: [name, count, users]
+      additionalProperties: false
+      properties:
+        name: {type: string, description: Slack emoji name without colons}
+        count: {type: integer, minimum: 1}
+        users:
+          description: Slack user IDs. Can be shorter than count.
+          type: array
+          items: {type: string}
+    ThreadResponse:
+      type: object
+      required: [parent, parent_missing, replies]
+      additionalProperties: false
+      properties:
+        parent:
+          anyOf:
+            - {$ref: '#/components/schemas/Message'}
+            - {type: 'null'}
+        parent_missing: {type: boolean}
+        replies: {$ref: '#/components/schemas/MessagePage'}
+    SearchRequest:
+      type: object
+      required: [query]
+      additionalProperties: false
+      properties:
+        query: {type: string, minLength: 1, maxLength: 2000}
+        mode: {type: string, enum: [literal, semantic, hybrid], default: literal}
+        channel_ids:
+          type: array
+          items: {type: string, format: uuid}
+          default: []
+        sender_ids:
+          type: array
+          items: {type: string}
+          default: []
+        from: {type: [string, 'null'], format: date-time}
+        to: {type: [string, 'null'], format: date-time}
+        limit: {type: integer, minimum: 1, maximum: 100, default: 20}
+        cursor: {type: [string, 'null']}
+    SearchHit:
+      type: object
+      required: [message, score]
+      additionalProperties: false
+      properties:
+        message: {$ref: '#/components/schemas/Message'}
+        score: {type: [number, 'null'], format: double}
+    SearchResponse:
+      type: object
+      required: [items, next_cursor, executed_modes, partial]
+      additionalProperties: false
+      properties:
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/SearchHit'}
+        next_cursor: {type: [string, 'null']}
+        executed_modes:
+          type: array
+          items: {type: string, enum: [literal, semantic, hybrid]}
+        partial: {type: boolean}
+    ArchiveStatus:
+      type: object
+      required: [channel_count, message_count, pending_jobs, semantic_ready, mode]
+      additionalProperties: false
+      properties:
+        channel_count: {type: integer, format: int64, minimum: 0}
+        message_count: {type: integer, format: int64, minimum: 0}
+        pending_jobs: {type: integer, format: int64, minimum: 0}
+        semantic_ready: {type: boolean}
+        mode: {type: string}
+    Health:
+      type: object
+      required: [status]
+      additionalProperties: false
+      properties:
+        status: {type: string, enum: [ok]}

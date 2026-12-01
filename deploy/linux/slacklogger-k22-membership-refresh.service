@@ -1,0 +1,19 @@
+[Unit]
+Description=Refresh only the pinned k22 viewer membership
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=slackdev
+Group=slackdev
+UMask=0077
+ExecStartPre=/usr/bin/sha256sum --check /srv/slacklogger/k22/private/membership-refresh-helper.sha256
+ExecStart=/usr/bin/python3 /srv/slacklogger/k22/bin/refresh-k22-membership.py --config /srv/slacklogger/k22/private/membership-refresh.json --config-sha256 @APPROVED_CONFIG_SHA256@ --token-file @EXISTING_PRIVATE_TOKEN_FILE@ --pgpass-file @EXISTING_OWNER_PGPASS_FILE@ --state /srv/slacklogger/k22/membership-refresh-state/backoff.json
+TimeoutStartSec=420
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/slacklogger/k22/membership-refresh-state
+PrivateTmp=yes
+StandardOutput=null
+StandardError=null

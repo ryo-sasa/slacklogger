@@ -1,0 +1,42 @@
+{
+  "canvas": [
+    1920,
+    1200
+  ],
+  "pages": [
+    {
+      "page": "01-overview",
+      "nodes": 79,
+      "edges": 9,
+      "unrelated_card_crossings": 0
+    },
+    {
+      "page": "02-ingestion",
+      "nodes": 91,
+      "edges": 10,
+      "unrelated_card_crossings": 0
+    },
+    {
+      "page": "03-access-search",
+      "nodes": 68,
+      "edges": 9,
+      "unrelated_card_crossings": 0
+    },
+    {
+      "page": "04-startup-keys",
+      "nodes": 93,
+      "edges": 13,
+      "unrelated_card_crossings": 0
+    },
+    {
+      "page": "05-recovery",
+      "nodes": 84,
+      "edges": 10,
+      "unrelated_card_crossings": 0
+    }
+  ],
+  "rendered": true,
+  "drawio_preview_exported": true,
+  "browser_typography_verified": true,
+  "external_asset_urls": 0
+}

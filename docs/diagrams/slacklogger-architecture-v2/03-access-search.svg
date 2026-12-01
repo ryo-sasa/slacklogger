@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920px" height="1200px" viewBox="0 0 1920 1200" role="img">
+<title>「誰が読むか」を確かめてから、ログを返す。</title><desc>収集できる範囲と、利用者が閲覧できる範囲は別。DB・添付への直接アクセスを利用者へ開かない。</desc>
+<defs>
+<marker id="arrow087F83" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#087F83"/></marker>
+<marker id="arrow346EA6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#346EA6"/></marker>
+<marker id="arrowCCD8DF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#CCD8DF"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1200" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<path d="M64,206 L1856,206" stroke="#CCD8DF" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+<path d="M64,1134 L1856,1134" stroke="#CCD8DF" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+<path d="M444,389 L520,389" stroke="#346EA6" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow346EA6)"/>
+<path d="M900,389 L976,389" stroke="#346EA6" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow346EA6)"/>
+<path d="M1356,389 L1432,389" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M1644,478 L1644,536 L339,536" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter"/>
+<path d="M339,536 L339,592" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M939,536 L939,592" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M1539,536 L1539,592" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<rect x="64" y="42" width="46" height="5" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<text x="126" y="47" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#536A79">SLACKLOGGER   /   TARGET ARCHITECTURE   /   03</text>
+<text x="64" y="119" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="37" font-weight="600" text-anchor="start" fill="#172F40">「誰が読むか」を確かめてから、ログを返す。</text>
+<text x="64" y="168" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#536A79">収集できる範囲と、利用者が閲覧できる範囲は別。DB・添付への直接アクセスを利用者へ開かない。</text>
+<text x="64" y="1168" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#536A79">完成形の設計図  ·  実装・検証状況は README に分離  ·  2026-09-28</text>
+<text x="1856" y="1170" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#172F40">03 / 05</text>
+<rect x="64" y="300" width="380" height="178" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="64" y="300" width="4" height="178" fill="#346EA6" stroke="none" stroke-width="1.3"/>
+<image x="88" y="325" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iNyIgcj0iMyIvPjxwYXRoIGQ9Ik01IDIxdi0zYTcgNyAwIDAgMSAxNCAwdjMiLz48L2c+PC9zdmc+"/>
+<text x="148" y="344" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">利用者・ブラウザ</text>
+<text x="88" y="404" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">社内限定の接続経路</text>
+<text x="88" y="433" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">チャンネル・期間・検索語</text>
+<rect x="520" y="300" width="380" height="178" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="520" y="300" width="4" height="178" fill="#346EA6" stroke="none" stroke-width="1.3"/>
+<image x="544" y="325" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDVoMjB2NWEyIDIgMCAwIDAgMCA0djVIMnYtNWEyIDIgMCAwIDAgMC00ek0xNSA1djNtMCAzdjJtMCAzdjMiLz48L2c+PC9zdmc+"/>
+<text x="604" y="344" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">本人の確認</text>
+<text x="544" y="404" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">個人認証 → 有効なsession</text>
+<text x="544" y="433" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">IdP・本番の接続方式は未選定</text>
+<rect x="976" y="300" width="380" height="178" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="976" y="300" width="4" height="178" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="1000" y="325" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im0xMiAyIDkgNHY2YzAgNS01IDgtOSAxMC00LTItOS01LTktMTBWNnpNNyAxMmwzIDMgNy03Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="1060" y="344" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">閲覧できる範囲を決定</text>
+<text x="1000" y="404" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">現在のmembershipと収集許可</text>
+<text x="1000" y="433" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">チャンネル・保持方針を照合</text>
+<rect x="1432" y="300" width="424" height="178" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="1432" y="300" width="4" height="178" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="1456" y="325" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHBhdGggZD0iTTcgNi41aC4xTTcgMTcuNWguMU0xMiA2LjVoNU0xMiAxNy41aDUiLz48L2c+PC9zdmc+"/>
+<text x="1516" y="344" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">Archive API</text>
+<text x="1456" y="404" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">許可範囲で取得・検索</text>
+<text x="1456" y="433" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">各経路で同じ認可を適用</text>
+<text x="64" y="264" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#087F83">認証・認可  /  毎回のリクエストで確認</text>
+<rect x="64" y="592" width="550" height="300" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="64" y="592" width="4" height="300" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="88" y="617" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik04IDVoMTRNOCAxMmgxNE04IDE5aDE0TTIgNWgxTTIgMTJoMU0yIDE5aDEiLz48L2c+PC9zdmc+"/>
+<text x="148" y="636" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">一覧・スレッド</text>
+<text x="88" y="696" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">チャンネルのタイムライン</text>
+<text x="88" y="725" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">親投稿と返信・添付参照</text>
+<text x="88" y="754" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79"></text>
+<text x="88" y="783" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">PostgreSQLの正本を読む</text>
+<text x="88" y="812" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">削除済み・範囲外の投稿は返さない</text>
+<rect x="664" y="592" width="550" height="300" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="664" y="592" width="4" height="300" fill="#346EA6" stroke="none" stroke-width="1.3"/>
+<image x="688" y="617" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEwIiBjeT0iMTAiIHI9IjciLz48cGF0aCBkPSJtMTUgMTUgNyA3Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="748" y="636" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">キーワード・意味検索</text>
+<text x="688" y="696" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">文字列検索：通常索引 / pg_trgm</text>
+<text x="688" y="725" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">意味検索：pgvector + ローカルモデル</text>
+<text x="688" y="754" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79"></text>
+<text x="688" y="783" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">候補取得から結果返却まで認可</text>
+<text x="688" y="812" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">モデル未準備は503、別方式へ黙って代替しない</text>
+<rect x="1264" y="592" width="592" height="300" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="1264" y="592" width="4" height="300" fill="#AA6B19" stroke="none" stroke-width="1.3"/>
+<image x="1288" y="617" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNBQTZCMTkiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im05IDE3IDgtOGEzIDMgMCAwIDAtNC00TDQgMTRhNSA1IDAgMCAwIDcgN0wyMiAxME03IDE0bDgtOCIvPjwvZz48L3N2Zz4="/>
+<text x="1348" y="636" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">添付の取得</text>
+<text x="1288" y="696" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">投稿への閲覧権と、添付状態を確認</text>
+<text x="1288" y="725" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">暗号化objectを必要なときだけ復号</text>
+<text x="1288" y="754" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79"></text>
+<text x="1288" y="783" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">完全性を検証して利用者へ配信</text>
+<text x="1288" y="812" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">本番の暗号形式は確定前 / D0ではage検証</text>
+<rect x="64" y="945" width="1792" height="149" fill="#F4F8FA" stroke="none" stroke-width="1.3"/>
+<image x="90" y="973" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im0xMiAyIDkgNHY2YzAgNS01IDgtOSAxMC00LTItOS01LTktMTBWNnpNNyAxMmwzIDMgNy03Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="156" y="988" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#172F40">権限が変わったら、以前の結果を引き継がない</text>
+<text x="156" y="1024" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A79">policy世代と署名cursorを照合。失効時は409で再検索。</text>
+<text x="156" y="1055" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A79">利用者切替・logoutでは、表示とcursorを破棄する。</text>
+<image x="1038" y="973" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjQiIHk9IjEwIiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiLz48cGF0aCBkPSJNNyAxMFY2YTUgNSAwIDAgMSAxMCAwdjRNMTIgMTR2NCIvPjwvZz48L3N2Zz4="/>
+<text x="1104" y="988" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#172F40">収集用Slack token ≠ 利用者のsession</text>
+<text x="1104" y="1024" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A79">APIが検証したprincipalを使い、入力user_idを信用しない。</text>
+<text x="1104" y="1055" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A79">認可なしは401、範囲外の資源は404で拒否する。</text>
+</svg>

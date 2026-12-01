@@ -1,0 +1,7 @@
+# 自動登録（membership 設定）の drop-in の雛形。利用者を分けた配置用。system unit の drop-in になる。
+# <MEMBERSHIP_BIN> は /etc/slacklogger/auto-register.json の membership_bin に置き換える。
+# 設定ファイルの SHA-256 は記録用。この版のバイナリは --config のパスだけを読む。
+# settings-sha256: {SETTINGS_SHA256}
+[Service]
+ExecStart=
+ExecStart=/usr/bin/env -i PATH=/usr/bin:/bin HOME=/nonexistent <MEMBERSHIP_BIN> --config {SETTINGS_PATH} run

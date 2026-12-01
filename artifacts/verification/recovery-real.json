@@ -1,0 +1,24 @@
+{
+  "backup_encrypted_bytes": 122598,
+  "manifest_verified": true,
+  "latest_ledger_added_after_backup": true,
+  "wrong_key": "restore_authentication_failed",
+  "tamper_hash": "manifest_mismatch",
+  "tamper_integrity_even_rehashed": "restore_authentication_failed",
+  "quarantine_zero_active_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "tombstones": 2,
+  "latest_deletion_reapplied": true,
+  "application_connect_denied": true,
+  "no_plaintext_dump_file": true
+}

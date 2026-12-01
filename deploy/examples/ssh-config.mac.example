@@ -1,0 +1,21 @@
+# Mac ~/.ssh/config example for the two-hop Windows -> WSL path.
+# Replace placeholders only in a private copy. No key is included here.
+
+Host slacklogger-win
+    HostName CHANGE_ME_WINDOWS_HOST
+    Port 22
+    User CHANGE_ME_WINDOWS_USER
+    IdentityFile ~/.ssh/CHANGE_ME_WINDOWS_KEY
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+
+# The target address is resolved by the Windows jump host.  127.0.0.1 here
+# therefore means Windows-host loopback, not the Mac's loopback.
+Host slacklogger-wsl
+    HostName 127.0.0.1
+    Port 2222
+    User slackdev
+    ProxyJump slacklogger-win
+    IdentityFile ~/.ssh/CHANGE_ME_WSL_KEY
+    IdentitiesOnly yes

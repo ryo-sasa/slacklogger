@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily fetch of new SlackLogger attachments
+
+[Timer]
+OnCalendar=*-*-* 05:10:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

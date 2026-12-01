@@ -1,0 +1,12 @@
+[
+  {"id":"semantic-query-01","text":"勤務時間の打刻を修正する方法","expected_ids":["semantic-msg-01","semantic-msg-02"]},
+  {"id":"semantic-query-02","text":"有給や休暇を申請する手順","expected_ids":["semantic-msg-03","semantic-msg-04"]},
+  {"id":"semantic-query-03","text":"給与明細と振込額を確認したい","expected_ids":["semantic-msg-05","semantic-msg-06"]},
+  {"id":"semantic-query-04","text":"領収書を使った経費精算","expected_ids":["semantic-msg-07","semantic-msg-08"]},
+  {"id":"semantic-query-05","text":"二要素認証やパスワードの再設定","expected_ids":["semantic-msg-09","semantic-msg-10"]},
+  {"id":"semantic-query-06","text":"本番リリース後に戻す手順","expected_ids":["semantic-msg-11","semantic-msg-12"]},
+  {"id":"semantic-query-07","text":"障害発生時の連絡と報告","expected_ids":["semantic-msg-13","semantic-msg-14"]},
+  {"id":"semantic-query-08","text":"会議の議題と議事録","expected_ids":["semantic-msg-15","semantic-msg-16"]},
+  {"id":"semantic-query-09","text":"備品購入の発注と見積比較","expected_ids":["semantic-msg-17","semantic-msg-18"]},
+  {"id":"semantic-query-10","text":"入社した人のアカウント導入案内","expected_ids":["semantic-msg-19","semantic-msg-20"]}
+]

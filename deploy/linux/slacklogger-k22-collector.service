@@ -1,0 +1,37 @@
+# Uninstalled contract. Only the sole runtime operator may install/enable
+# after source/binary SHA, capacity, synthetic DB and identity checks pass.
+# binary.sha256 pins the immutable /srv/slacklogger/k22/bin/slacklogger.
+# Private EnvironmentFile supplies existing credentials; never commit values.
+[Unit]
+After=network.target
+StartLimitIntervalSec=30min
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=slackdev
+Group=slackdev
+WorkingDirectory=/srv/slacklogger/k22
+Environment=SLACKLOGGER_MODE=production-k22
+EnvironmentFile=/srv/slacklogger/k22/config/collector.env
+ExecStartPre=/usr/bin/sha256sum --check /srv/slacklogger/k22/config/binary.sha256
+ExecStart=/usr/bin/env SLACKLOGGER_MODE=production-k22 /srv/slacklogger/k22/bin/slacklogger slack-collect --team-id T06QNS223C4 --archive-workspace-id ${SLACKLOGGER_K22_WORKSPACE_ID} --archive-channel-id ${SLACKLOGGER_K22_CHANNEL_ID} --phase continuous --observation-start ${SLACKLOGGER_K22_OBSERVATION_START} --interval-seconds 60
+Restart=on-failure
+RestartSec=60s
+TimeoutStopSec=30s
+KillSignal=SIGTERM
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=read-only
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=512M
+MemorySwapMax=0
+TasksMax=128
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

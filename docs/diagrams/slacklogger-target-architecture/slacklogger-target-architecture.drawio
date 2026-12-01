@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-09-28T00:00:00.000Z" agent="SlackLogger deterministic architecture diagram generator" version="31.1.5" type="device">
+  <diagram id="p01" name="01 全体構成">
+    <mxGraphModel dx="2180" dy="1370" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2180" pageHeight="1370" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p01_v001" value="&lt;div&gt;Windows host&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F4F6F8;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="375" width="1285" height="925" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v002" value="&lt;div&gt;WSL2 / Linux filesystem&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EDF3F8;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="455" y="475" width="1215" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v003" value="&lt;div&gt;AWS account · key operations&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F7F5FB;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1735" y="410" width="405" height="840" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e024" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p01_v004" target="p01_v005">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e025" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p01_v005" target="p01_v006">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e026" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p01_v006" target="p01_v008">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e027" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p01_v008" target="p01_v009">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_e028" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1" source="p01_v009" target="p01_v011">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1690" y="630" />
+              <mxPoint x="1690" y="1170" />
+              <mxPoint x="820" y="1170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e029" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p01_v015" target="p01_v010">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="607" />
+              <mxPoint x="390" y="748" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e030" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p01_v016" target="p01_v010">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="792" />
+              <mxPoint x="390" y="748" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e031" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p01_v010" target="p01_v011">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="830" />
+              <mxPoint x="820" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e032" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="p01_v010" target="p01_v012">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="748" />
+              <mxPoint x="1410" y="840" />
+              <mxPoint x="1255" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e033" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p01_v010" target="p01_v013">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1405" y="748" />
+              <mxPoint x="1405" y="1085" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e034" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p01_v011" target="p01_v014">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="940" />
+              <mxPoint x="1120" y="830" />
+              <mxPoint x="1400" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e035" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p01_v007" target="p01_aws017">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1660" y="432" />
+              <mxPoint x="1660" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e036" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p01_aws017" target="p01_aws019">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2050" y="521" />
+              <mxPoint x="2050" y="726" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e037" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=block;startFill=1;" edge="1" parent="1" source="p01_v014" target="p01_aws019">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1715" y="917" />
+              <mxPoint x="1715" y="726" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_e038" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8290A2;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p01_aws019" target="p01_aws021">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2110" y="726" />
+              <mxPoint x="2130" y="726" />
+              <mxPoint x="2130" y="931" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p01_v004" value="&lt;div&gt;利用者&lt;br/&gt;個人アカウント&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=20;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F1F4F7;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="935" y="28" width="310" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v005" value="&lt;div&gt;社内端末 / browser&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="910" y="135" width="360" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v006" value="&lt;div&gt;社内限定接続 · HTTPS/TLS&lt;br/&gt;経路・IdPは未選定&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="245" width="380" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v007" value="&lt;div&gt;Windows service startup · TPM/CNG&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="428" width="410" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v008" value="&lt;div&gt;閲覧UI&lt;br/&gt;機能確認段階&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="535" width="310" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v009" value="&lt;div&gt;Rust Archive API&lt;br/&gt;read-only · 認可付き&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1270" y="535" width="325" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v010" value="&lt;div&gt;Rust archive process&lt;br/&gt;Collector / importer / jobs / workers&lt;br/&gt;同一コードベースの実行モード&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="690" width="480" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v011" value="&lt;div&gt;PostgreSQL&lt;br/&gt;pg_tde · pg_trgm · pgvector&lt;br/&gt;messages / revisions / inbox / jobs / policy&lt;br/&gt;採用方針 · 保存漏れ試験は未合格&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#7E8C9D;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="865" width="570" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v012" value="&lt;div&gt;ローカル embedding&lt;br/&gt;実モデルでの意味検索&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1135" y="865" width="240" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v013" value="&lt;div&gt;age encrypted&lt;br/&gt;attachments / objects&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#7E8C9D;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1425" y="1035" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v014" value="&lt;div&gt;OpenBao&lt;br/&gt;Raft storage · Auto Unseal&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1425" y="865" width="220" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v015" value="&lt;div&gt;Slack SaaS&lt;br/&gt;Web API history/replies&lt;br/&gt;Events / Socket Mode は候補&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#A6AFBA;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="28" y="555" width="335" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v016" value="&lt;div&gt;過去ログ files&lt;br/&gt;ZIP / JSON / Excel&lt;br/&gt;local staging → scope mapping&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#A6AFBA;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="28" y="740" width="335" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_aws017" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_access_management_iam_roles_anywhere;" vertex="1" parent="1">
+          <mxGeometry x="1894" y="485" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v018" value="&lt;div&gt;IAM Roles Anywhere&lt;br/&gt;STS short-term credentials&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1823" y="567" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_aws019" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.key_management_service;" vertex="1" parent="1">
+          <mxGeometry x="1894" y="690" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v020" value="&lt;div&gt;AWS Key Management Service&lt;br/&gt;OpenBao Auto Unseal&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1823" y="772" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_aws021" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#E7157B;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;" vertex="1" parent="1">
+          <mxGeometry x="1894" y="895" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v022" value="&lt;div&gt;AWS CloudTrail&lt;br/&gt;鍵操作の監査metadata&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1823" y="977" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p01_v023" value="&lt;div&gt;Slack本文・添付はAWSへ送らない&lt;br/&gt;DB・検索・objectはホスト内&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=16;fontColor=#4E5B6D;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1770" y="1100" width="330" height="82" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p02" name="02 取得・取込データフロー">
+    <mxGraphModel dx="2140" dy="1560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2140" pageHeight="1560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p02_e014" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v001" target="p02_v003">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e015" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v002" target="p02_v004">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e016" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v003" target="p02_v005">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e017" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v004" target="p02_v006">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e018" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p02_v005" target="p02_v007">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="582" />
+              <mxPoint x="610" y="775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_e019" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p02_v006" target="p02_v007">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1435" y="582" />
+              <mxPoint x="1435" y="775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_e020" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B36A6A;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p02_v007" target="p02_v008">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e021" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v007" target="p02_v009">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e022" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v009" target="p02_v010">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="1145" />
+              <mxPoint x="400" y="1145" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_e023" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v009" target="p02_v011">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e024" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p02_v011" target="p02_v012">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e025" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p02_v009" target="p02_v013">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_e026" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p02_v013" target="p02_v010">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="1407" />
+              <mxPoint x="80" y="1407" />
+              <mxPoint x="80" y="1262" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_e027" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p02_v013" target="p02_v012">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1700" y="1407" />
+              <mxPoint x="2070" y="1407" />
+              <mxPoint x="2070" y="1262" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_v001" value="&lt;div&gt;Slack SaaS&lt;br/&gt;Web API history/replies&lt;br/&gt;Events / Socket Mode は候補&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="110" width="410" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v002" value="&lt;div&gt;過去ログ原本&lt;br/&gt;ZIP / JSON / Excel&lt;br/&gt;原本は読取専用&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="110" width="410" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v003" value="&lt;div&gt;live collector / scheduler&lt;br/&gt;手動history/replies実装あり&lt;br/&gt;定期poller・Events受信は未実装&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="310" width="410" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v004" value="&lt;div&gt;制御された local staging&lt;br/&gt;hash / source provenance&lt;br/&gt;原本保持は承認policy内&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="310" width="410" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v005" value="&lt;div&gt;live event inbox&lt;br/&gt;まず耐久commit → ACK&lt;br/&gt;重処理は非同期へ&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="520" width="410" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v006" value="&lt;div&gt;明示 workspace/channel mapping&lt;br/&gt;Slack ID allowlist · nameから推測しない&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="520" width="510" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v007" value="&lt;div&gt;parser / normalizer&lt;br/&gt;workspace・channel境界を検証&lt;br/&gt;tsは文字列で保持 · float変換なし&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="715" width="650" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v008" value="&lt;div&gt;unknown scope / invalid record&lt;br/&gt;本文でなく理由metadataのみ保留&lt;br/&gt;scope・閲覧権を推測しない&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FBECEC;strokeColor=#C68282;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1570" y="720" width="440" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v009" value="&lt;div&gt;共通 ingest transaction&lt;br/&gt;key = workspace + channel + source ts&lt;br/&gt;same key + same content → duplicate · 異版 → revision · 古い版 → stale&lt;br/&gt;inbox processed / messages / revisions / tombstone / jobs / checkpoint / coverage を原子的に確定&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="920" width="1000" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v010" value="&lt;div&gt;PostgreSQL archive&lt;br/&gt;messages · revisions · raw inbox&lt;br/&gt;import source hash / parser revision / coverage&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1190" width="520" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v011" value="&lt;div&gt;durable DB jobs / workers&lt;br/&gt;attachment · local embedding · retention/purge&lt;br/&gt;lease / retry / version fence&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="1190" width="520" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v012" value="&lt;div&gt;age-encrypted object store&lt;br/&gt;file bytes are downloaded only in target design&lt;br/&gt;current implementation: metadata only&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="1190" width="520" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_v013" value="&lt;div&gt;削除 / 保持期限 → body・raw・revision・vector・添付をpurge · 最新tombstoneがlate importとrestore後の再公開を防止&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=15;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="1370" width="1000" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p03" name="03 閲覧・検索・認可">
+    <mxGraphModel dx="2160" dy="1410" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2160" pageHeight="1410" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p03_v001" value="&lt;div&gt;Archive host · private data plane&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F6F8FA;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="65" width="2040" height="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e017" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v002" target="p03_v004">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e018" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v003" target="p03_v005">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e019" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v004" target="p03_v006">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e020" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v006" target="p03_v007">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e021" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p03_v005" target="p03_v007">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="565" y="535" />
+              <mxPoint x="565" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e022" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8290A2;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p03_v007" target="p03_v008">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="585" y="695" />
+              <mxPoint x="585" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e023" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v007" target="p03_v009">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="815" />
+              <mxPoint x="300" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e024" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v007" target="p03_v010">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e025" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v007" target="p03_v011">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1415" y="815" />
+              <mxPoint x="1325" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e026" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v007" target="p03_v012">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1540" y="695" />
+              <mxPoint x="1780" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e027" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0;entryY=0;" edge="1" parent="1" source="p03_v009" target="p03_v013">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="1080" />
+              <mxPoint x="420" y="1080" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e028" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v010" target="p03_v013">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e029" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=1;entryY=0;" edge="1" parent="1" source="p03_v011" target="p03_v013">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1325" y="1080" />
+              <mxPoint x="1550" y="1080" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_e030" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p03_v012" target="p03_v014">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_e031" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=0;entryX=1;entryY=1;startArrow=block;startFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p03_v014" target="p03_v012">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1515" y="1120" />
+              <mxPoint x="1515" y="1070" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p03_v002" value="&lt;div&gt;利用者&lt;br/&gt;個人principal&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=19;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F1F4F7;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="95" width="340" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v003" value="&lt;div&gt;会社IdP / OIDC等&lt;br/&gt;具体IdPは未選定&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;dashed=1;dashPattern=6 4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="255" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v004" value="&lt;div&gt;Browser UI&lt;br/&gt;TLS · no direct DB access&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="250" width="440" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v005" value="&lt;div&gt;検証済み issuer + subject&lt;br/&gt;→ principal / session&lt;br/&gt;本人の有効性・失効を毎回確認&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="465" width="420" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v006" value="&lt;div&gt;Archive API&lt;br/&gt;AuthContextはサーバーが生成&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="420" width="440" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v007" value="&lt;div&gt;現在の認可scope&lt;br/&gt;principal · workspace · channel membership · collection target · archive policy&lt;br/&gt;authz/policy epoch · disabled/stale/unknown は拒否&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="620" width="850" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v008" value="&lt;div&gt;opaque keyset cursor&lt;br/&gt;principal / filter / policy epoch / expiryに束縛&lt;br/&gt;認可そのものにはしない&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="690" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v009" value="&lt;div&gt;timeline / thread&lt;br/&gt;認可後に本文・返信を返す&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="930" width="420" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v010" value="&lt;div&gt;literal search&lt;br/&gt;PostgreSQL + pg_trgm&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="930" width="420" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v011" value="&lt;div&gt;semantic search&lt;br/&gt;local model → pgvector exact&lt;br/&gt;version / model revision一致&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="930" width="430" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v012" value="&lt;div&gt;attachment endpoint&lt;br/&gt;visible message referenceを検証&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1570" y="930" width="420" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v013" value="&lt;div&gt;PostgreSQL (local)&lt;br/&gt;検索・件数・snippet・thread・cursor対象をscopeで絞ってから結果を生成&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="1130" width="910" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v014" value="&lt;div&gt;age object store&lt;br/&gt;認可後decrypt → verify&lt;br/&gt;再度session / membershipを確認&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1570" y="1130" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v015" value="&lt;div&gt;message body / attachment / embeddingはホスト内。AWSや外部modelへ送らない。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=16;fontColor=#4E5B6D;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="1260" width="1390" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="p03_v016" value="&lt;div&gt;D0 token-fileは開発用。&lt;br/&gt;本番IdP認証とは別。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=15;fontColor=#6B7685;align=left;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;" vertex="1" parent="1">
+          <mxGeometry x="95" y="1260" width="460" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p04" name="04 起動・鍵管理経路 A/B">
+    <mxGraphModel dx="2360" dy="1440" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2360" pageHeight="1440" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p04_v001" value="&lt;div&gt;Windows host&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F7F6F2;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="65" width="525" height="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v002" value="&lt;div&gt;WSL2 / Linux runtime&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F2F6FA;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="65" width="950" height="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v003" value="&lt;div&gt;AWS account&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F7F5FB;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1610" y="65" width="710" height="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e022" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p04_v004" target="p04_v007">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e023" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p04_v004" target="p04_v005">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e024" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p04_v005" target="p04_v006">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e025" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p04_v007" target="p04_v008">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1085" y="300" />
+              <mxPoint x="1255" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e026" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p04_v006" target="p04_aws013">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1560" y="615" />
+              <mxPoint x="1560" y="276" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e027" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p04_aws013" target="p04_aws019">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1900" y="276" />
+              <mxPoint x="1900" y="649" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e028" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p04_aws019" target="p04_aws015">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2160" y="649" />
+              <mxPoint x="2160" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e029" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=0.5;entryX=1;entryY=0.5;startArrow=block;startFill=1;" edge="1" parent="1" source="p04_aws015" target="p04_v008">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="495" />
+              <mxPoint x="1580" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e030" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8290A2;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p04_aws015" target="p04_aws017">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2115" y="491" />
+              <mxPoint x="2115" y="776" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e031" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p04_v006" target="p04_v008">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="615" />
+              <mxPoint x="750" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e032" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="p04_v008" target="p04_v009">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="470" />
+              <mxPoint x="835" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e033" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p04_v009" target="p04_v010">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e034" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=0;entryX=0.5;entryY=1;startArrow=block;startFill=1;" edge="1" parent="1" source="p04_v010" target="p04_v008">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1445" y="770" />
+              <mxPoint x="1490" y="770" />
+              <mxPoint x="1490" y="555" />
+              <mxPoint x="1255" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_e035" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p04_v010" target="p04_v011">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_e036" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B36A6A;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p04_v012" target="p04_v010">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="1017" />
+              <mxPoint x="560" y="870" />
+              <mxPoint x="1035" y="870" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p04_v004" value="&lt;div&gt;Windows boot / service supervisor&lt;br/&gt;サインイン前の起動目標 · 未検証&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="155" width="425" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v005" value="&lt;div&gt;TPM 2.0 / CNG&lt;br/&gt;non-exportable machine identity&lt;br/&gt;試験鍵生成・通常export拒否の記録のみ&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#A18B57;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="345" width="425" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v006" value="&lt;div&gt;Windows TPM auth helper&lt;br/&gt;A: Roles Anywhere署名&lt;br/&gt;B: OpenBao cert login / renew&lt;br/&gt;Windows↔WSL IPCは要検証&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#A18B57;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="550" width="425" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v007" value="&lt;div&gt;WSL2 distro → systemd readiness&lt;br/&gt;DB / API / collectorはreadiness依存順に起動&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=18;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="155" width="810" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v008" value="&lt;div&gt;OpenBao (WSL2 target placement)&lt;br/&gt;independent Raft storage&lt;br/&gt;sealed → AWS KMS Auto Unseal (A)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="405" width="390" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v009" value="&lt;div&gt;short-lived Bao token&lt;br/&gt;protected bridge / atomic renew&lt;br/&gt;no log / no plaintext fallback&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=15;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;dashed=1;dashPattern=6 4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="650" width="310" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v010" value="&lt;div&gt;PostgreSQL + pg_tde&lt;br/&gt;B: authenticated OpenBao key provider&lt;br/&gt;DB starts only after key readiness&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="800" width="410" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v011" value="&lt;div&gt;API / workers → collector&lt;br/&gt;start after DB + application secrets readiness&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="875" y="1090" width="575" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v012" value="&lt;div&gt;sealed / token missing / readiness false&lt;br/&gt;API・DB・collector stay closed&lt;br/&gt;bounded retry + secret-free alert&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FBECEC;strokeColor=#C68282;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="940" width="425" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_aws013" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_access_management_iam_roles_anywhere;" vertex="1" parent="1">
+          <mxGeometry x="1720" y="240" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v014" value="&lt;div&gt;IAM Roles Anywhere&lt;br/&gt;Trust Anchor / role&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1649" y="322" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_aws015" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.key_management_service;" vertex="1" parent="1">
+          <mxGeometry x="1985" y="455" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v016" value="&lt;div&gt;AWS Key Management Service&lt;br/&gt;seal/unseal operations&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1914" y="537" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_aws017" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#E7157B;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;" vertex="1" parent="1">
+          <mxGeometry x="1985" y="740" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v018" value="&lt;div&gt;AWS CloudTrail&lt;br/&gt;key-control audit metadata&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1914" y="822" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_aws019" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sts;" vertex="1" parent="1">
+          <mxGeometry x="1682" y="610" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v020" value="&lt;div&gt;AWS Security Token Service&lt;br/&gt;short-term credentials · A&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1611" y="692" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p04_v021" value="&lt;div&gt;A and B are separate. KMS is not called for every SQL/key read.&lt;br/&gt;No long-term AWS access key is stored on the host.&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=16;fontColor=#4E5B6D;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1665" y="1065" width="600" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p05" name="05 再起動・通常復元・独立DR">
+    <mxGraphModel dx="2260" dy="1420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2260" pageHeight="1420" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p05_v001" value="&lt;div&gt;通常再起動 · same host&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F5F8FA;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="55" y="70" width="650" height="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v002" value="&lt;div&gt;通常backup / restore&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#F5F8FA;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="755" y="70" width="700" height="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v003" value="&lt;div&gt;KMS / TPM独立復旧&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=14;fontFamily=Hiragino Sans;fontSize=20;fontColor=#3B4A5D;align=left;verticalAlign=top;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FBF7F1;strokeColor=#A8B3C1;strokeWidth=1.4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1505" y="70" width="700" height="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e029" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v004" target="p05_aws005">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e030" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p05_aws005" target="p05_aws007">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="455" y="351" />
+              <mxPoint x="455" y="504" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p05_e031" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p05_aws007" target="p05_aws009">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="455" y="504" />
+              <mxPoint x="455" y="669" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p05_e032" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="p05_aws009" target="p05_v011">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="455" y="669" />
+              <mxPoint x="455" y="770" />
+              <mxPoint x="680" y="770" />
+              <mxPoint x="680" y="862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p05_e033" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v011" target="p05_v012">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e034" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v012" target="p05_v013">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e035" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B36A6A;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p05_v004" target="p05_v014">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="675" y="220" />
+              <mxPoint x="685" y="220" />
+              <mxPoint x="685" y="1270" />
+              <mxPoint x="650" y="1270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p05_e036" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v015" target="p05_v016">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e037" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v016" target="p05_v017">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e038" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v017" target="p05_v018">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e039" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v018" target="p05_v019">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e040" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v019" target="p05_v020">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e041" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p05_v021" target="p05_v022">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e042" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v023" target="p05_v024">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e043" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9A7A32;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="p05_v022" target="p05_v024">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2180" y="475" />
+              <mxPoint x="2180" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p05_e044" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v024" target="p05_v025">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_e045" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#526274;strokeWidth=1.6;endArrow=block;endFill=1;fontFamily=Hiragino Sans;fontSize=14;fontColor=#566579;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p05_v025" target="p05_v026">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v004" value="&lt;div&gt;Windows / WSL2 restart&lt;br/&gt;original TPM and device available&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="175" width="540" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_aws005" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_access_management_iam_roles_anywhere;" vertex="1" parent="1">
+          <mxGeometry x="290" y="315" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v006" value="&lt;div&gt;IAM Roles Anywhere&lt;br/&gt;Trust Anchor / role&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="219" y="397" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_aws007" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sts;" vertex="1" parent="1">
+          <mxGeometry x="290" y="465" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v008" value="&lt;div&gt;AWS STS&lt;br/&gt;short-term credentials&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="219" y="547" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_aws009" value="" style="sketch=0;outlineConnect=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];fontColor=#232F3E;fillColor=#DD344C;strokeColor=#FFFFFF;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.key_management_service;" vertex="1" parent="1">
+          <mxGeometry x="290" y="630" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v010" value="&lt;div&gt;AWS KMS&lt;br/&gt;same seal key&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=14;fontColor=#39485A;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="219" y="712" width="220" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v011" value="&lt;div&gt;OpenBao Auto Unseal → B token renewal&lt;br/&gt;no manual unseal&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="810" width="540" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v012" value="&lt;div&gt;PostgreSQL / WAL / age objects ready&lt;br/&gt;only after keys and readiness checks&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="965" width="540" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v013" value="&lt;div&gt;API / worker / collection resumes&lt;br/&gt;if dependencies are healthy&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="1115" width="540" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v014" value="&lt;div&gt;Network/KMS unavailable → sealed, retry, fail closed&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=15;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FBECEC;strokeColor=#C68282;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="1230" width="540" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v015" value="&lt;div&gt;整合した通常backup&lt;br/&gt;PostgreSQL physical backup + required WAL&lt;br/&gt;OpenBao snapshot / matching TDE key versions&lt;br/&gt;encrypted attachment objects + manifest&lt;br/&gt;最新 deletion ledger は別入力&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="805" y="165" width="600" height="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v016" value="&lt;div&gt;shared PC外のbackup保管&lt;br/&gt;製品・保管先は未選定&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="870" y="420" width="470" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v017" value="&lt;div&gt;通常restore&lt;br/&gt;元AWS KMS / OpenBao / TDE key versionが必要&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="805" y="575" width="600" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v018" value="&lt;div&gt;quarantine · serving disabled&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FBECEC;strokeColor=#C68282;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="805" y="765" width="600" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v019" value="&lt;div&gt;verify DB/WAL/object integrity&lt;br/&gt;apply latest deletion ledger / retention policy&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="805" y="930" width="600" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v020" value="&lt;div&gt;explicit scope review → approved API scope only&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="805" y="1120" width="600" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v021" value="&lt;div&gt;独立復旧stream · design proposal&lt;br/&gt;logical DB export + attachment stream&lt;br/&gt;public-key encryption before ordinary file write&lt;br/&gt;never place independent private key on host&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;dashed=1;dashPattern=6 4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1555" y="165" width="600" height="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v022" value="&lt;div&gt;共有PC・AWS外の別保管領域&lt;br/&gt;product / operator未選定&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFFFFF;strokeColor=#738196;strokeWidth=1.35;dashed=1;dashPattern=6 4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1615" y="425" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v023" value="&lt;div&gt;offline independent recovery secret&lt;br/&gt;independent of runtime KMS / TPM&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=15;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FFF5DF;strokeColor=#C9A34B;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1615" y="585" width="480" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v024" value="&lt;div&gt;new PostgreSQL / OpenBao key hierarchy&lt;br/&gt;restore from independent encrypted stream&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF2FB;strokeColor=#7C9BBE;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1555" y="745" width="600" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v025" value="&lt;div&gt;quarantine · serving disabled&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=17;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#FBECEC;strokeColor=#C68282;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1555" y="915" width="600" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v026" value="&lt;div&gt;verify integrity + apply latest deletion ledger&lt;br/&gt;explicit scope review&lt;br/&gt;then expose only approved scope&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=9;fontFamily=Hiragino Sans;fontSize=16;fontColor=#233143;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fillColor=#EAF4EE;strokeColor=#86A68F;strokeWidth=1.35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1555" y="1070" width="600" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v027" value="&lt;div&gt;KMS喪失時、OpenBao snapshot + recovery shares&lt;br/&gt;だけではAuto Unseal/データ復旧不可。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=16;fontColor=#7C3333;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="1240" width="680" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="p05_v028" value="&lt;div&gt;独立DRの実装・restore・再公開は未統合／未実証。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;fontFamily=Hiragino Sans;fontSize=15;fontColor=#6B7685;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;shadow=0;glass=0;" vertex="1" parent="1">
+          <mxGeometry x="1555" y="1240" width="600" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

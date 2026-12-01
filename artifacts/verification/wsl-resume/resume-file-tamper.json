@@ -1,0 +1,10 @@
+{
+  "pg16": {
+    "tamper_503_no_plaintext": true,
+    "restored_200": true
+  },
+  "tde": {
+    "tamper_503_no_plaintext": true,
+    "restored_200": true
+  }
+}

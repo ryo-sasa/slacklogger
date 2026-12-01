@@ -1,0 +1,12 @@
+test_input_backslashes_are_literal_and_inner_single_quotes_are_rejected (test_prepare_api_env.PrepareApiEnvTests.test_input_backslashes_are_literal_and_inner_single_quotes_are_rejected) ... ok
+test_partial_object_settings_are_rejected_without_redacting_values (test_prepare_api_env.PrepareApiEnvTests.test_partial_object_settings_are_rejected_without_redacting_values) ... ok
+test_prepare_rejects_same_resolved_source_and_destination (test_prepare_api_env.PrepareApiEnvTests.test_prepare_rejects_same_resolved_source_and_destination) ... ok
+test_serializer_emits_systemd_double_quoted_escaping (test_prepare_api_env.PrepareApiEnvTests.test_serializer_emits_systemd_double_quoted_escaping) ... ok
+test_shell_expression_is_rejected_without_echoing_secret_text (test_prepare_api_env.PrepareApiEnvTests.test_shell_expression_is_rejected_without_echoing_secret_text) ... ok
+test_whitelist_excludes_owner_test_urls_and_other_values (test_prepare_api_env.PrepareApiEnvTests.test_whitelist_excludes_owner_test_urls_and_other_values) ... ok
+test_write_requires_private_owned_parent_and_keeps_static_errors (test_prepare_api_env.PrepareApiEnvTests.test_write_requires_private_owned_parent_and_keeps_static_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

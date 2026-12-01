@@ -1,0 +1,14 @@
+# 見張り（決定論的な判定のみ、AIなし）。30分ごとに、タイマーから起動される。
+[Unit]
+Description=SlackLogger attachment monitor (deterministic checks)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/slack-attachments/code
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=@PYTHON@ %h/slack-attachments/code/monitor_check.py --root %h/slack-attachments
+ExecStart=@PYTHON@ %h/slack-attachments/code/monitor_apply.py --root %h/slack-attachments
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/slack-attachments

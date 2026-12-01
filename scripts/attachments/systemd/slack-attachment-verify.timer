@@ -1,0 +1,11 @@
+# 毎日、500件のサンプル検証。全件（--full）は別途、月1回などを手動で設定する。作るだけで、有効化はしない。
+[Unit]
+Description=Daily SlackLogger blob sample verification
+
+[Timer]
+OnCalendar=*-*-* 04:30:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

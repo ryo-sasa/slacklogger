@@ -1,0 +1,91 @@
+{
+  "aborted_requests": 0,
+  "attempted_requests": 61,
+  "dry_run": false,
+  "error_categories": {},
+  "error_rate": 0.0,
+  "error_requests": 0,
+  "fixture": {
+    "messages": 20,
+    "queries": 10
+  },
+  "generated_at": "2026-09-20T17:39:06+00:00",
+  "limits": {
+    "max_concurrency": 4,
+    "max_requests": 80,
+    "request_timeout_seconds": 10.0,
+    "wall_time_limit_seconds": 120.0
+  },
+  "modes": {
+    "literal": {
+      "aborted_count": 0,
+      "attempted_count": 30,
+      "error_categories": {},
+      "error_count": 0,
+      "error_rate": 0.0,
+      "latency_ms": {
+        "count": 30,
+        "max": 7.628,
+        "p50": 3.563,
+        "p95": 5.906
+      },
+      "planned_count": 30,
+      "status_counts": {
+        "200": 30
+      },
+      "successful_count": 30
+    },
+    "semantic": {
+      "aborted_count": 0,
+      "attempted_count": 30,
+      "error_categories": {},
+      "error_count": 0,
+      "error_rate": 0.0,
+      "latency_ms": {
+        "count": 30,
+        "max": 160.52,
+        "p50": 121.731,
+        "p95": 144.271
+      },
+      "planned_count": 30,
+      "status_counts": {
+        "200": 30
+      },
+      "successful_count": 30
+    }
+  },
+  "ok": true,
+  "planned_requests": 61,
+  "preflight": {
+    "attempted": true,
+    "authorized_channel_count": 1,
+    "authorized_message_count": 20,
+    "error_code": null,
+    "latency_ms": 11.413,
+    "mode": "literal+semantic",
+    "pending_jobs": 0,
+    "semantic_ready": true,
+    "status": 200,
+    "success": true
+  },
+  "schema_version": "slacklogger-load-smoke-v1",
+  "status_counts": {
+    "200": 61
+  },
+  "successful_requests": 61,
+  "synthetic_only": true,
+  "target_port": 8081,
+  "wall_time_exceeded": false,
+  "wall_time_ms": 972.454,
+  "workload": {
+    "concurrency": 4,
+    "modes": [
+      "literal",
+      "semantic"
+    ],
+    "preflight_requests": 1,
+    "requests_per_mode": 30,
+    "rounds": 3,
+    "search_requests": 60
+  }
+}

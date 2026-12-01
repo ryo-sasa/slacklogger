@@ -1,0 +1,9 @@
+[Unit]
+Description=SlackLogger attachments: verify the store and the encrypted copy weekly
+
+[Timer]
+OnCalendar=Sun *-*-* 09:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

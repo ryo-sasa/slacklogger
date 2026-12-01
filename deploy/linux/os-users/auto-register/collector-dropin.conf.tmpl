@@ -1,0 +1,6 @@
+# 自動登録（収集）の drop-in の雛形。利用者を分けた配置用。移行の道具と WSL の ~/auto-register が使う。
+# 手で編集しない。<COLLECTOR_BIN> は /etc/slacklogger/auto-register.json の collector_bin に置き換える。
+# 収集の本体（バンドル）を変えたら、この雛形と auto-register.json を同じバンドルに合わせる。
+[Service]
+ExecStart=
+ExecStart=<COLLECTOR_BIN> slack-collect-public --plan {PLAN_PATH} --plan-sha256 {PLAN_SHA256} --windows {WINDOWS_PATH} --windows-sha256 {WINDOWS_SHA256}

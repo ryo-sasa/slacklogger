@@ -1,0 +1,21 @@
+# OpenSSH client example for the Windows host. This file contains no key.
+# Replace placeholders in a private client config; do not commit the filled copy.
+
+Host slacklogger-win
+    HostName CHANGE_ME_WINDOWS_HOST
+    Port 22
+    User CHANGE_ME_WINDOWS_USER
+    IdentityFile C:/Users/CHANGE_ME_WINDOWS_USER/.ssh/CHANGE_ME_KEY
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+
+# When running an SSH client on the Windows host itself, the WSL sshd is the
+# separate loopback hop below. It is not a public listener and is not a Mac
+# localhost address.
+Host slacklogger-wsl-local
+    HostName 127.0.0.1
+    Port 2222
+    User slackdev
+    IdentityFile C:/Users/CHANGE_ME_WINDOWS_USER/.ssh/CHANGE_ME_WSL_KEY
+    IdentitiesOnly yes

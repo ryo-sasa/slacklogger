@@ -1,0 +1,13 @@
+# Secret-free PostgreSQL 16 D0 cluster settings. Apply manually to the
+# dedicated cluster only; this fragment does not create or alter a cluster.
+
+listen_addresses = '127.0.0.1'
+port = 55432
+max_connections = 40
+shared_buffers = '128MB'
+password_encryption = 'scram-sha-256'
+log_statement = 'none'
+log_min_error_statement = 'panic'
+log_parameter_max_length = 0
+log_parameter_max_length_on_error = 0
+shared_preload_libraries = ''

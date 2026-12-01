@@ -1,0 +1,92 @@
+[
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-d0-scenario-new-v1",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000900.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000900.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "D0固定シナリオの初回投稿を表す合成本文です。",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-d0-scenario-edit-v1",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000900.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000901.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "D0固定シナリオの編集後に見える合成本文です。",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-d0-scenario-reverse-v1",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000900.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000900.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "D0固定シナリオの古い版を表す合成本文です。",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-d0-scenario-delete-v1",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000900.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000902.000001",
+    "change": {
+      "kind": "delete"
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-d0-scenario-late-import-v1",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000900.000001"
+    },
+    "source_kind": "import",
+    "source_version": "1700000901.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "D0固定シナリオの削除後に届く古い合成importです。",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  }
+]

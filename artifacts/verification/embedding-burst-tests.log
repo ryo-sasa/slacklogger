@@ -1,0 +1,19 @@
+test_authentication_and_correlation_id_are_safe (services.embedding.test_server.HTTPContractTests.test_authentication_and_correlation_id_are_safe) ... ok
+test_connection_limit_returns_bounded_json_and_closes (services.embedding.test_server.HTTPContractTests.test_connection_limit_returns_bounded_json_and_closes) ... ok
+test_embed_success_and_oversize_are_json (services.embedding.test_server.HTTPContractTests.test_embed_success_and_oversize_are_json) ... ok
+test_inference_busy_wait_is_bounded_and_execution_is_capped (services.embedding.test_server.HTTPContractTests.test_inference_busy_wait_is_bounded_and_execution_is_capped) ... ok
+test_unsupported_method_does_not_emit_html (services.embedding.test_server.HTTPContractTests.test_unsupported_method_does_not_emit_html) ... ok
+test_pinned_tokenizer_keeps_prefix_boundary_for_japanese_and_ascii (services.embedding.test_server.RealTokenizerContractTests.test_pinned_tokenizer_keeps_prefix_boundary_for_japanese_and_ascii) ... ok
+test_empty_text_and_invalid_kind_are_explicit (services.embedding.test_server.TokenChunkTests.test_empty_text_and_invalid_kind_are_explicit) ... ok
+test_passage_chunks_cover_every_token_with_bounded_overlap (services.embedding.test_server.TokenChunkTests.test_passage_chunks_cover_every_token_with_bounded_overlap) ... ok
+test_passage_hard_limit_is_explicit (services.embedding.test_server.TokenChunkTests.test_passage_hard_limit_is_explicit) ... ok
+test_prefixed_token_boundary_must_be_proven (services.embedding.test_server.TokenChunkTests.test_prefixed_token_boundary_must_be_proven) ... ok
+test_query_has_prefix_special_tokens_and_rejects_tail (services.embedding.test_server.TokenChunkTests.test_query_has_prefix_special_tokens_and_rejects_tail) ... ok
+test_model_manifest_checks_size_and_digest (services.embedding.test_server.TokenFileTests.test_model_manifest_checks_size_and_digest) ... ok
+test_token_rejects_symlink (services.embedding.test_server.TokenFileTests.test_token_rejects_symlink) ... ok
+test_token_requires_private_regular_file (services.embedding.test_server.TokenFileTests.test_token_requires_private_regular_file) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.442s
+
+OK

@@ -1,0 +1,19 @@
+# 07PC が保存した暗号化の出力を写しの置き場へ移し、07PC の添付の暗号文のうち NixOS に無い分を
+# 写す。写し先の上書きと削除はしない（雛形。有効化は承認の後）。
+# 設定は ~/.config/slacklogger-attachments.env。移す処理が台帳を読むので、SLACK_ATTACH_REMOTE_COMMAND が要る。
+# NAS へも写すときは、同じファイルに SLACK_ATTACH_NAS=… を足す。
+[Unit]
+Description=SlackLogger attachments: pull the encrypted copy
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h
+EnvironmentFile=%h/.config/slacklogger-attachments.env
+Environment=PATH=%h/.nix-profile/bin:/run/current-system/sw/bin:/run/wrappers/bin:/usr/bin:/bin
+# 固定した写し（install_runtime.sh）だけを実行する。中身が変わっていれば起動しない。
+ExecStartPre=/bin/sh -c 'cd %h/.local/share/slacklogger-attachments/current && sha256sum --quiet --strict -c SHA256SUMS'
+ExecStart=/bin/sh %h/.local/share/slacklogger-attachments/current/pull_copy.sh
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=2h
+NoNewPrivileges=yes

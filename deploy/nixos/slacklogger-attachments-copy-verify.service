@@ -1,0 +1,19 @@
+# 07PC の保存先をサービス用の鍵で読み戻し、NixOS の写しを台帳の一覧と照合して復旧用の鍵で
+# 全件を復号する。~/.config/slacklogger-attachments.env の RECOVERY_IDENTITY が必須で、
+# 無ければ失敗する（雛形。有効化は承認の後）。鍵のファイルは age に渡すだけで、中身を読まない。
+[Unit]
+Description=SlackLogger attachments: verify the store and the encrypted copy
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h
+EnvironmentFile=%h/.config/slacklogger-attachments.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/share/slacklogger-ops/age/bin:%h/.nix-profile/bin:/run/current-system/sw/bin:/run/wrappers/bin:/usr/bin:/bin
+# 固定した写し（install_runtime.sh）だけを実行する。中身が変わっていれば起動しない。
+ExecStartPre=/bin/sh -c 'cd %h/.local/share/slacklogger-attachments/current && sha256sum --quiet --strict -c SHA256SUMS'
+ExecStart=/bin/sh %h/.local/share/slacklogger-attachments/current/weekly_verify.sh
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=3h
+NoNewPrivileges=yes

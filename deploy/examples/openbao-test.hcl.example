@@ -1,0 +1,18 @@
+# TEST ONLY. Disposable loopback OpenBao configuration for the isolated lab.
+# This intentionally has no AWS KMS seal, TPM integration, TLS certificate,
+# token, policy, or production recovery setting. Do not use it for deployment.
+
+ui = false
+disable_mlock = true
+api_addr = "http://127.0.0.1:18200"
+cluster_addr = "http://127.0.0.1:18201"
+
+listener "tcp" {
+  address       = "127.0.0.1:18200"
+  cluster_address = "127.0.0.1:18201"
+  tls_disable   = true
+}
+
+storage "file" {
+  path = "/srv/slacklogger/lab/private/bao-data"
+}

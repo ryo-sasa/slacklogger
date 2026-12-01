@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-09-21T03:09:01.786504+00:00",
+  "host": "SEISAKUHP-06 WSL Ubuntu-24.04",
+  "rust_normal_passed": 74,
+  "pg16_database_api_cli_passed": 19,
+  "tde_database_api_cli_passed": 19,
+  "age_cli_interop_passed": 1,
+  "embedding_tests_passed": 15,
+  "embedding_tests_skipped": 0,
+  "api_env_tests_passed": 7,
+  "recovery_unit_tests_passed": 12,
+  "runtime_migrations_each": 6,
+  "tde_application_tables_encrypted": "25/25",
+  "binary_sha256": "ac6935d59ed0d82f760f35a431fb1c0f9f3f3ff4d93a9a070901d5259d900cd2",
+  "old_socket_setting_reproduces_EADDRINUSE": true,
+  "fixed_service_restart": "passed; NRestarts=0",
+  "G05": "not passed; statistics plaintext remains",
+  "R0_R1": "not accepted",
+  "scope": "synthetic D0 only; no actual Slack/AWS API; no host restart or boot changes"
+}

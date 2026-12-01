@@ -1,0 +1,11 @@
+# 毎週日曜 02:30 に復元の照合をする（02:00 のダンプの後。本番には接続しない）。
+[Unit]
+Description=Weekly SlackLogger encrypted dump restore check
+
+[Timer]
+OnCalendar=Sun *-*-* 02:30:00
+AccuracySec=1min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

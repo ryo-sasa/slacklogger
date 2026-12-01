@@ -1,0 +1,115 @@
+   Compiling archive-adapters v0.1.0 (/home/slackdev/projects/slacklogger/crates/archive-adapters)
+   Compiling slacklogger v0.1.0 (/home/slackdev/projects/slacklogger/apps/slacklogger)
+   Compiling archive-sources v0.1.0 (/home/slackdev/projects/slacklogger/crates/archive-sources)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.69s
+     Running unittests src/lib.rs (target/debug/deps/archive_adapters-f935a21bf50c0832)
+
+running 7 tests
+test cursor::tests::cursor_is_bound_to_principal_resource_policy_and_filter ... ok
+test embedding_http::tests::endpoint_requires_numeric_loopback_and_discards_path ... ok
+test embedding_http::tests::token_rejects_whitespace_and_missing_values ... ok
+test embedding_http::tests::fake_or_wrong_response_contract_is_rejected ... ok
+test store::tests::like_escaping_keeps_wildcards_literal ... ok
+test embedding_http::tests::response_requires_ordered_finite_unit_vectors ... ok
+test store::tests::migration_is_readable_by_nonowner_role ... ignored, requires the dedicated synthetic TEST_DATABASE_URL and app role
+
+test result: ok. 6 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/postgres_store.rs (target/debug/deps/postgres_store-21dae670c6e2ca70)
+
+running 4 tests
+test postgres_authorization_search_files_and_cursors_are_bound ... ignored, requires dedicated synthetic PostgreSQL
+test postgres_ingest_is_atomic_monotonic_and_thread_safe ... ignored, requires dedicated synthetic PostgreSQL
+test postgres_jobs_are_fenced_and_embedding_versions_are_safe ... ignored, requires dedicated synthetic PostgreSQL
+test postgres_semantic_search_and_atomic_multichunk_commit ... ignored, requires dedicated synthetic PostgreSQL
+
+test result: ok. 0 passed; 0 failed; 4 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_core-a82b1ef898c9f90b)
+
+running 15 tests
+test embedding::tests::validation_rejects_bad_dimensions_nan_and_non_unit_values ... ok
+test error::tests::codes_are_stable_without_exposing_input_details ... ok
+test embedding::tests::fake_embedding_is_deterministic_finite_and_unit ... ok
+test fixtures::tests::fixture_covers_ordering_duplicate_bot_tombstone_and_files ... ok
+test model::tests::change_uses_nested_internal_tag ... ok
+test model::tests::ingest_page_validates_tenant_and_size ... ok
+test fixtures::tests::fixture_is_parseable_and_only_contains_expected_tenants ... ok
+test model::tests::hybrid_is_explicitly_unsupported ... ok
+test model::tests::normalizes_text_without_changing_content ... ok
+test model::tests::report_records_all_outcomes ... ok
+test model::tests::page_and_search_defaults_are_contract_values ... ok
+test timestamp::tests::rejects_aliases_and_non_six_digit_values ... ok
+test model::tests::validation_rejects_bad_identity_and_file_metadata ... ok
+test timestamp::tests::parses_without_float_rounding ... ok
+test timestamp::tests::serde_is_a_string ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_sources-3917faf8c9bc8e35)
+
+running 9 tests
+test parser::tests::import_observation_time_does_not_become_source_version ... ok
+test parser::tests::changed_uses_nested_message_edit_timestamp_and_delete_uses_deleted_ts ... ok
+test parser::tests::checked_in_daily_fixture_is_synthetic_and_parseable ... ok
+test parser::tests::mapping_requires_explicit_allowlist_and_never_uses_channel_name ... ok
+test parser::tests::invalid_records_are_held_with_fixed_reason_counts_without_body ... ok
+test parser::tests::parses_daily_messages_without_float_conversion_and_normalizes_parent_thread ... ok
+test transport::tests::expired_cursor_keeps_last_committed_page_and_checkpoint_boundary ... ok
+test transport::tests::rate_limit_retries_same_cursor_and_commits_after_success ... ok
+test transport::tests::store_failure_does_not_advance_checkpoint_or_commit_failed_page ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/slacklogger-0f3b9ea6bf7d6e8d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/slacklogger-c6d0ea23e16ce10c)
+
+running 5 tests
+test tests::cursor_key_requires_exactly_32_bytes_of_hex ... ok
+test tests::generated_session_token_is_opaque_and_validated ... ok
+test tests::provider_mode_accepts_only_explicit_fake_or_local_real_values ... ok
+test tests::semantic_fixture_is_checked_in_and_has_stable_ids_without_runtime_input ... ok
+test tests::semantic_fixture_timestamp_mapping_is_stable_and_strict ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/api_contract.rs (target/debug/deps/api_contract-17bbcb49582d8f43)
+
+running 6 tests
+test isolated_database_authz_and_contract ... ignored, requires isolated PostgreSQL
+test isolated_database_health_contract ... ignored, requires isolated PostgreSQL
+test liveness_is_management_only_and_contains_no_database_details ... ok
+test protected_routes_require_bearer_and_ignore_user_headers ... ok
+test malformed_auth_is_a_safe_json_error_without_token_echo ... ok
+test unstructured_router_errors_are_normalized_with_the_same_request_id ... ok
+
+test result: ok. 4 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_adapters
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_sources
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests slacklogger
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

@@ -1,0 +1,13 @@
+# 毎日 02:00（NixOS の時刻帯、JST）に暗号化ダンプを取る。07PC の毎日 03:30 からの admission の延長（長いと 70 分）と、
+# 隔週月曜 03:00 の 07PC の再起動の前に終わらせる（約 25 秒）。NixOS が止まっていた分は、起動後に 1 回だけ取る。
+[Unit]
+Description=Daily SlackLogger encrypted database dump
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+RandomizedDelaySec=300
+AccuracySec=1min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

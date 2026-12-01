@@ -1,0 +1,10 @@
+[Unit]
+Description=SlackLogger custom emoji images every day
+
+[Timer]
+OnCalendar=*-*-* 04:40:00
+Persistent=true
+Unit=slacklogger-custom-emoji.service
+
+[Install]
+WantedBy=timers.target

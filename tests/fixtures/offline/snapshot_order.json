@@ -1,0 +1,6 @@
+[
+  {"type":"message","subtype":"message_changed","message":{"user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_EDITED_BODY","ts":"1700000830.000001","edited":{"ts":"1700000831.000001"}}},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_OLDER_SNAPSHOT_BODY","ts":"1700000830.000001"},
+  {"type":"message","subtype":"message_deleted","deleted_ts":"1700000830.000001","event_ts":"1700000832.000001"},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_LATE_SNAPSHOT_BODY","ts":"1700000830.000001"}
+]

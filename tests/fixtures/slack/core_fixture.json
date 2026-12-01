@@ -1,0 +1,194 @@
+[
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-child-before-parent",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000000.000002"
+    },
+    "source_kind": "event",
+    "source_version": "1700000000.000002",
+    "change": {
+      "kind": "upsert",
+      "text": "合成スレッドの返信（親より先に到着）",
+      "author_id": "U_SYN_A",
+      "thread_ts": "1700000000.000001",
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-parent",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000000.000001"
+    },
+    "source_kind": "history",
+    "source_version": "1700000000.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "合成スレッドの親メッセージ",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-edit-new",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000000.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000001.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "合成スレッドの編集後本文",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-history-stale",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000000.000001"
+    },
+    "source_kind": "history",
+    "source_version": "1700000000.000003",
+    "change": {
+      "kind": "upsert",
+      "text": "編集前の古い合成本文",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-delete",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000000.000003"
+    },
+    "source_kind": "event",
+    "source_version": "1700000003.000001",
+    "change": {
+      "kind": "delete"
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-import-after-delete",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000000.000003"
+    },
+    "source_kind": "import",
+    "source_version": "1700000002.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "削除後に来た古いimport（復活不可）",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-bot-file",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000004.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000004.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "合成botが添付メタデータを投稿しました。",
+      "author_id": "U_SYN_BOT",
+      "thread_ts": null,
+      "subtype": "bot_message",
+      "files": [
+        {
+          "slack_file_id": "F_SYN_001",
+          "name": "synthetic-note.txt",
+          "mime_type": "text/plain",
+          "size": 42
+        }
+      ]
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-duplicate",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000005.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000005.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "同じevent_idを二度送る合成メッセージ",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "event_id": "evt-duplicate",
+    "source": {
+      "team_id": "T_SYN_A",
+      "channel_id": "C_SYN_A",
+      "ts": "1700000005.000001"
+    },
+    "source_kind": "event",
+    "source_version": "1700000005.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "同じevent_idを二度送る合成メッセージ",
+      "author_id": "U_SYN_A",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  },
+  {
+    "workspace_id": "99999999-9999-4999-8999-999999999999",
+    "event_id": "evt-workspace-b",
+    "source": {
+      "team_id": "T_SYN_B",
+      "channel_id": "C_SYN_B",
+      "ts": "1700000010.000001"
+    },
+    "source_kind": "history",
+    "source_version": "1700000010.000001",
+    "change": {
+      "kind": "upsert",
+      "text": "別workspace・別principal用の合成メッセージ",
+      "author_id": "U_SYN_B",
+      "thread_ts": null,
+      "subtype": null,
+      "files": []
+    }
+  }
+]

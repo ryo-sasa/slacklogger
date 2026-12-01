@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "queries": 10,
+    "expected_top1": 10,
+    "synthetic_only": true
+  },
+  "tde": {
+    "queries": 10,
+    "expected_top1": 10,
+    "synthetic_only": true
+  }
+}

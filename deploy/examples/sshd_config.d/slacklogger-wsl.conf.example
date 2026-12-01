@@ -1,0 +1,12 @@
+# Example only: the seven currently audited WSL sshd directives for the D0
+# loopback hop. Install manually as /etc/ssh/sshd_config.d/slacklogger-wsl.conf
+# only after reviewing the active access path. This file is not applied by the
+# repo. Future SSH hardening is a separate task.
+
+Port 2222
+ListenAddress 127.0.0.1
+AllowUsers slackdev
+PermitRootLogin no
+PubkeyAuthentication yes
+PasswordAuthentication yes
+KbdInteractiveAuthentication no

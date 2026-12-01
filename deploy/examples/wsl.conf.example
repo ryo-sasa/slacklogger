@@ -1,0 +1,9 @@
+# Example only: /etc/wsl.conf for the dedicated D0 WSL environment.
+# Review against the host's current policy before applying; this file is not
+# copied or enabled by the repository.
+
+[boot]
+systemd=true
+
+[user]
+default=slackdev

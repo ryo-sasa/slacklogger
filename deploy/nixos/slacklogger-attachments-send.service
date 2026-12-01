@@ -1,0 +1,24 @@
+# 添付の暗号化・07PC への送り・取り込み（NixOS の利用者の unit の雛形。有効化は本番の手順の承認の後）。
+# 設定は ~/.config/slacklogger-attachments.env（0600）に置く:
+#   SERVICE_RECIPIENT=…（サービス用の公開鍵のファイル）
+#   RECOVERY_RECIPIENT=…（復旧用の公開鍵のファイル）
+#   KEY_VERSION=k22-attach-v1
+#   SLACK_ATTACH_REMOTE_COMMAND=…/slacklogger-attachments --config …/attachments-importer.json
+# 実行するスクリプトは ~/.local/share/slacklogger-attachments/current に置く。置くのと版の切り替えは
+# scripts/attachments/encrypted/install_runtime.sh <コミット>。
+# age の入れ方は slacklogger-k22-backup.service の先頭のコメントのとおり。
+[Unit]
+Description=SlackLogger attachments: encrypt, send and import
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h
+EnvironmentFile=%h/.config/slacklogger-attachments.env
+Environment=PATH=%h/.local/share/slacklogger-ops/age/bin:%h/.nix-profile/bin:/run/current-system/sw/bin:/run/wrappers/bin:/usr/bin:/bin
+# 固定した写し（install_runtime.sh）だけを実行する。中身が変わっていれば起動しない。
+ExecStartPre=/bin/sh -c 'cd %h/.local/share/slacklogger-attachments/current && sha256sum --quiet --strict -c SHA256SUMS'
+ExecStart=/bin/sh %h/.local/share/slacklogger-attachments/current/send_and_import.sh
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=2h
+NoNewPrivileges=yes

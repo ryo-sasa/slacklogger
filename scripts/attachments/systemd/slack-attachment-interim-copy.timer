@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily interim encrypted copy of SlackLogger attachments (after the daily fetch)
+
+[Timer]
+OnCalendar=*-*-* 06:30:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

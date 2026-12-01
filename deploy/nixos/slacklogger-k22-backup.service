@@ -1,0 +1,20 @@
+# 本番 DB（07PC）の暗号化ダンプを NixOS に 1 本取り、保持（日次 7 本＋週次 4 本）を整理する。
+# 本番は読み取りだけ。手順と構成は docs/recovery.md。置くだけで、有効化は利用者の承認後に行う:
+#   cp deploy/nixos/slacklogger-k22-backup*.service deploy/nixos/slacklogger-k22-backup*.timer ~/.config/systemd/user/
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now slacklogger-k22-backup.timer slacklogger-k22-backup-verify.timer
+# age は利用者のプロファイルに入れず、nix の gc root にしておく（PATH の先頭が `%h/.local/share/slacklogger-ops/age/bin`）:
+#   nix build nixpkgs#age --out-link ~/.local/share/slacklogger-ops/age
+[Unit]
+Description=SlackLogger encrypted database dump (07PC to NixOS)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/src/slacklogger
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/share/slacklogger-ops/age/bin:%h/.nix-profile/bin:/run/current-system/sw/bin:/run/wrappers/bin:/usr/bin:/bin
+ExecStart=/usr/bin/env python3 -B %h/src/slacklogger/scripts/ops/k22_encrypted_dump.py dump
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=40min
+NoNewPrivileges=yes

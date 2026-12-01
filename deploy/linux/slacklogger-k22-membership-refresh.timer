@@ -1,0 +1,11 @@
+[Unit]
+Description=Check fixed k22 viewer membership every two minutes
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=120s
+AccuracySec=5s
+Unit=slacklogger-k22-membership-refresh.service
+
+[Install]
+WantedBy=timers.target

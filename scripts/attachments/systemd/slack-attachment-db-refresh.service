@@ -1,0 +1,15 @@
+# 収集の DB に記録された添付の未取得分を取りに行く（code/refresh_from_db.sh）。二重起動は fetcher の lock が 73 で断る。
+[Unit]
+Description=SlackLogger attachments: fetch files recorded by the collector (daily)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/slack-attachments/code
+ExecStart=/bin/sh %h/slack-attachments/code/refresh_from_db.sh
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=/run/current-system/sw/bin:%h/.nix-profile/bin
+SuccessExitStatus=73
+TimeoutStartSec=6h
+NoNewPrivileges=yes

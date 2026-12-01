@@ -1,0 +1,46 @@
+# SlackLogger bounded Slack Web API import example.
+# This file contains placeholders only. Do not put a token in this file.
+# The token file must be an absolute path outside the repository with mode 0600.
+
+SLACKLOGGER_MODE=d0
+
+# Required formal team ID. Do not derive this from the workspace slug; obtain it
+# from the approved auth.test result and pass the exact value here.
+SLACKLOGGER_SLACK_TEAM_ID=REPLACE_WITH_AUTH_TEST_TEAM_ID
+SLACKLOGGER_SLACK_TOKEN_FILE=/absolute/path/outside/repository/slack-bot.token
+
+# Required only for slack-import. These are internal archive UUIDs, not Slack
+# workspace/channel IDs, and must be provisioned by the database owner.
+DATABASE_URL=postgres://slacklogger_app@127.0.0.1:55432/slacklogger_dev
+CURSOR_SIGNING_KEY=REPLACE_WITH_64_HEX_CHAR_D0_KEY
+SLACKLOGGER_ARCHIVE_WORKSPACE_ID=REPLACE_WITH_ARCHIVE_WORKSPACE_UUID
+SLACKLOGGER_ARCHIVE_CHANNEL_ID=REPLACE_WITH_ARCHIVE_CHANNEL_UUID
+
+# Explicit preflight; this command does not connect during normal startup:
+# cargo run -p slacklogger -- slack-probe
+
+# Bounded history plus discovered replies. Both bounds are required unless
+# --root-ts is supplied for one known thread:
+# cargo run -p slacklogger -- slack-import \
+#   --oldest 1700000000.000001 --latest 1700003600.000001 \
+#   --history-limit 100 --replies-limit 100 \
+#   --max-history-pages 100 --max-replies-pages 100 --max-threads 100 \
+#   --max-cursor-recoveries 1
+#
+# Slack is considered coverage-partial when the API reports is_limited, the
+# parser holds records, the store records same-version uncertainty, or a
+# thread is unavailable.  The enumeration cursor reaching the end is not by
+# itself a complete-coverage claim.
+#
+# Unavailable thread roots are skipped by default and retain their committed
+# boundary and failure history.  Recheck them only in an explicit run:
+# cargo run -p slacklogger -- slack-import \
+#   --oldest 1700000000.000001 --latest 1700003600.000001 \
+#   --retry-unavailable
+
+# One known thread instead of a history scan:
+# cargo run -p slacklogger -- slack-import \
+#   --root-ts 1700000000.000001 --replies-limit 100
+
+# This connector intentionally does not fetch files or members. Socket Mode and
+# event subscriptions are disabled for this stage.

@@ -1,0 +1,17 @@
+# 07PC の写しの一覧を送った記録と照らし、抜き取り（20 件と大きい 3 件、最新の jsonl の世代）を
+# バックアップの秘密鍵で復号して照合する。07PC は読むだけ。平文はディスクに書かない。
+[Unit]
+Description=SlackLogger attachments: verify the interim encrypted copy (weekly)
+Wants=network-online.target
+After=network-online.target slack-attachment-interim-copy.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/slack-attachments/code
+ExecStart=@PYTHON@ %h/slack-attachments/code/interim_copy.py verify
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/share/slacklogger-ops/age/bin:/run/current-system/sw/bin:%h/.nix-profile/bin
+UMask=0077
+Nice=10
+TimeoutStartSec=2h
+NoNewPrivileges=yes

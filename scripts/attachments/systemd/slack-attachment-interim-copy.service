@@ -1,0 +1,17 @@
+# 添付の暗号化した写し（暫定）を 07PC に足す（code/interim_copy.py send）。
+# 日次の取得の unit が動いている間は待つ。手順は docs/attachments.md。
+[Unit]
+Description=SlackLogger attachments: interim encrypted copy to 07PC (daily)
+Wants=network-online.target
+After=network-online.target slack-attachment-db-refresh.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/slack-attachments/code
+ExecStart=@PYTHON@ %h/slack-attachments/code/interim_copy.py send
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/share/slacklogger-ops/age/bin:/run/current-system/sw/bin:%h/.nix-profile/bin
+UMask=0077
+Nice=10
+TimeoutStartSec=6h
+NoNewPrivileges=yes

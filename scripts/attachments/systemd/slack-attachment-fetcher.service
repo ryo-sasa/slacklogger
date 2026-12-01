@@ -1,0 +1,26 @@
+# 取得担当。作るだけで、起動・有効化はしない（利用者の承認後に、systemctl --user start する）。
+# 終了コード 70/71/72/73/75/124 は再起動しない（RestartPreventExitStatus）。
+[Unit]
+Description=SlackLogger attachment fetcher (NixOS, no token on this host)
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=3600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+WorkingDirectory=%h/slack-attachments/code
+ExecStart=@PYTHON@ %h/slack-attachments/code/fetcher.py --root %h/slack-attachments
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=on-failure
+RestartSec=60
+RestartPreventExitStatus=70 71 72 73 75 124
+TimeoutStopSec=90
+KillSignal=SIGTERM
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/slack-attachments
+
+[Install]
+WantedBy=default.target

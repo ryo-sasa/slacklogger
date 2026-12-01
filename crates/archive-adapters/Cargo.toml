@@ -1,0 +1,26 @@
+[package]
+name = "archive-adapters"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+archive-auth.workspace = true
+archive-core.workspace = true
+archive-sources.workspace = true
+async-trait.workspace = true
+base64.workspace = true
+chrono.workspace = true
+hmac.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+sqlx.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+
+# Shared integration-test isolation support calls Linux namespace/FD libc APIs.
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+libc = "0.2"

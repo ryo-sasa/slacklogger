@@ -1,0 +1,8 @@
+{
+  "old_token_http": 403,
+  "atomic_file_replacement": true,
+  "pg_tde_new_key_creation_after_revoke": true,
+  "existing_table_read_after_revoke": true,
+  "postgres_restart_required": false,
+  "scope": "local synthetic lab; no TPM or AWS"
+}

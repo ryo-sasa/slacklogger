@@ -1,0 +1,5 @@
+[
+  {"type":"message","subtype":"future_subtype","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_ALL_HELD_BODY","ts":"1700000821.000001"},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_MISSING_TS_BODY"},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_INVALID_FILE_BODY","ts":"1700000821.000003","files":{"id":"F_SYN_BAD"}}
+]

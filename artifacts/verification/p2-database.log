@@ -1,0 +1,73 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running unittests src/lib.rs (target/debug/deps/archive_adapters-f935a21bf50c0832)
+
+running 1 test
+test store::tests::migration_is_readable_by_nonowner_role ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.11s
+
+     Running tests/postgres_store.rs (target/debug/deps/postgres_store-21dae670c6e2ca70)
+
+running 4 tests
+test postgres_authorization_search_files_and_cursors_are_bound ... ok
+test postgres_ingest_is_atomic_monotonic_and_thread_safe ... ok
+test postgres_jobs_are_fenced_and_embedding_versions_are_safe ... ok
+test postgres_semantic_search_and_atomic_multichunk_commit ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.57s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_core-a82b1ef898c9f90b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_sources-3917faf8c9bc8e35)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/slacklogger-0f3b9ea6bf7d6e8d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/slacklogger-c6d0ea23e16ce10c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/api_contract.rs (target/debug/deps/api_contract-17bbcb49582d8f43)
+
+running 2 tests
+test isolated_database_authz_and_contract ... ok
+test isolated_database_health_contract ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.31s
+
+   Doc-tests archive_adapters
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_sources
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests slacklogger
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

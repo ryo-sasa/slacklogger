@@ -1,0 +1,10 @@
+[
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_VALID_FIRST","ts":"1700000820.000001"},
+  {"type":"message","subtype":"future_subtype","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_HELD_BODY","ts":"1700000820.000002","event_id":"E_SYN_OFFLINE_HELD"},
+  {"type":"message","text":"SYNTHETIC_OFFLINE_MISSING_ID_BODY","ts":"1700000820.000003"},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_BAD_FILE_BODY","ts":"1700000820.000004","files":[{"id":"F_SYN_BAD","name":"synthetic.txt","size":-1}]},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_BAD_TIMESTAMP_BODY","ts":1700000820.5},
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_DISALLOWED_BODY","ts":"1700000820.000006","channel":"C_SYN_OTHER"},
+  "SYNTHETIC_OFFLINE_UNSUPPORTED_SHAPE",
+  {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_VALID_LAST","ts":"1700000820.000008"}
+]

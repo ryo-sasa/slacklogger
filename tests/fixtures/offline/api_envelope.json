@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "messages": [
+    {"type":"message","user":"U_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_API_BODY","ts":"1700000810.000001"},
+    {"type":"message","subtype":"bot_message","app_id":"A_SYN_OFFLINE","text":"SYNTHETIC_OFFLINE_API_BOT_BODY","ts":"1700000810.000002"}
+  ],
+  "has_more": false,
+  "response_metadata": {"next_cursor":""}
+}

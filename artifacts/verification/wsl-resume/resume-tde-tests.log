@@ -1,0 +1,103 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.26s
+     Running unittests src/lib.rs (target/debug/deps/archive_adapters-eed120a5ab3e1baf)
+
+running 1 test
+test store::tests::migration_is_readable_by_nonowner_role ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 3.60s
+
+     Running tests/postgres_store.rs (target/debug/deps/postgres_store-c8d137b182ba2a3f)
+
+running 11 tests
+test postgres_authorization_search_files_and_cursors_are_bound ... ok
+test postgres_file_completion_rejects_object_current_on_other_file ... ok
+test postgres_file_delivery_record_and_late_download_are_fenced ... ok
+test postgres_file_remove_readd_fences_old_object_and_requeues_job ... ok
+test postgres_import_audit_is_atomic_metadata_only_and_idempotent ... ok
+test postgres_ingest_is_atomic_monotonic_and_thread_safe ... ok
+test postgres_jobs_are_fenced_and_embedding_versions_are_safe ... ok
+test postgres_purge_blocks_external_object_and_reconcile_stays_local ... ok
+test postgres_purge_erases_deleted_derivatives_and_fences_late_imports ... ok
+test postgres_semantic_search_and_atomic_multichunk_commit ... ok
+test postgres_shared_file_purge_waits_until_last_message_is_deleted ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 4.82s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_core-79018ff30eda6935)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_objects-ecd79bd9c19d12cc)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/archive_sources-0f6d7b665affed77)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/slacklogger-08befc62cb867247)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/slacklogger-7043257bb732bc51)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+
+     Running tests/api_contract.rs (target/debug/deps/api_contract-7ba59f77f30964ec)
+
+running 6 tests
+test isolated_database_authz_and_contract ... ok
+test isolated_database_health_contract ... ok
+test isolated_file_delivery_provider_failures_are_safe_unavailable_errors ... ok
+test isolated_file_delivery_rechecks_membership_before_response ... ok
+test isolated_file_delivery_rechecks_message_visibility_before_response ... ok
+test isolated_file_delivery_rechecks_revoked_session_before_response ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 1.18s
+
+     Running tests/encrypted_fixture_cli.rs (target/debug/deps/encrypted_fixture_cli-38417aa8a40e41a4)
+
+running 1 test
+test encrypted_fixture_cli_drains_retirement_and_completes_purge ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.91s
+
+   Doc-tests archive_adapters
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_objects
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests archive_sources
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests slacklogger
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920px" height="1200px" viewBox="0 0 1920 1200" role="img">
+<title>入口はふたつ。保存するルールは、ひとつ。</title><desc>継続取得と過去ログを同じ更新処理へ渡し、重複・逆順・中断があっても履歴を壊さない。</desc>
+<defs>
+<marker id="arrow087F83" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#087F83"/></marker>
+<marker id="arrowAA6B19" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#AA6B19"/></marker>
+<marker id="arrowCCD8DF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#CCD8DF"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1200" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<path d="M64,206 L1856,206" stroke="#CCD8DF" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+<path d="M64,1134 L1856,1134" stroke="#CCD8DF" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+<path d="M364,427 L418,427" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M364,675 L418,675" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M718,427 L744,427 L744,582 L772,582" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M718,675 L744,675 L744,582" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter"/>
+<path d="M1072,582 L1126,582" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M1426,582 L1480,582" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)"/>
+<path d="M568,756 L568,778 L440,778 L440,797" stroke="#AA6B19" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrowAA6B19)" stroke-dasharray="6 5"/>
+<path d="M1668,697 L1668,736" stroke="#087F83" stroke-width="2.6" fill="none" stroke-linejoin="miter" marker-end="url(#arrow087F83)" stroke-dasharray="6 5"/>
+<rect x="64" y="42" width="46" height="5" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<text x="126" y="47" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#536A79">SLACKLOGGER   /   TARGET ARCHITECTURE   /   02</text>
+<text x="64" y="119" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="37" font-weight="600" text-anchor="start" fill="#172F40">入口はふたつ。保存するルールは、ひとつ。</text>
+<text x="64" y="168" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#536A79">継続取得と過去ログを同じ更新処理へ渡し、重複・逆順・中断があっても履歴を壊さない。</text>
+<text x="64" y="1168" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#536A79">完成形の設計図  ·  実装・検証状況は README に分離  ·  2026-09-28</text>
+<text x="1856" y="1170" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#172F40">02 / 05</text>
+<text x="64" y="267" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#087F83">入力</text>
+<text x="64" y="296" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">対象と出典を固定</text>
+<text x="418" y="267" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#087F83">取得・変換</text>
+<text x="418" y="296" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">元の情報を失わず解析</text>
+<text x="772" y="267" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#087F83">正規化</text>
+<text x="772" y="296" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">投稿の識別を揃える</text>
+<text x="1126" y="267" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#087F83">整合した更新</text>
+<text x="1126" y="296" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">DBの1トランザクション</text>
+<text x="1480" y="267" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#087F83">保存・後処理</text>
+<text x="1480" y="296" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">検索と閲覧へつなぐ</text>
+<rect x="64" y="346" width="300" height="162" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="64" y="346" width="4" height="162" fill="#346EA6" stroke="none" stroke-width="1.3"/>
+<image x="88" y="371" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDNoMTh2MTNIMTBsLTYgNXYtNUgzeiIvPjxwYXRoIGQ9Ik03IDdoMTBNNyAxMWg3Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="148" y="390" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">Slack API</text>
+<text x="88" y="450" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">履歴・スレッド返信</text>
+<text x="88" y="479" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">指定した対象・時間範囲</text>
+<rect x="64" y="594" width="300" height="162" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="64" y="594" width="4" height="162" fill="#346EA6" stroke="none" stroke-width="1.3"/>
+<image x="88" y="619" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDZWNGg4bDIgM2gxMHYxNEgyeiIvPjxwYXRoIGQ9Ik0yIDEwaDIwIi8+PC9nPjwvc3ZnPg=="/>
+<text x="148" y="638" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">旧ログの原本</text>
+<text x="88" y="698" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">JSON / ZIP / Excel</text>
+<text x="88" y="727" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">原本は残して読み取る</text>
+<rect x="418" y="346" width="300" height="162" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="418" y="346" width="4" height="162" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="442" y="371" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yMCA3QTkgOSAwIDAgMCA0IDVMMiA4bTAtNXY1aDVNNCAxN2E5IDkgMCAwIDAgMTYgMmwyLTNtMCA1di01aC01Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="502" y="390" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">Collector</text>
+<text x="442" y="450" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">定期取得・範囲を重ねて補完</text>
+<text x="442" y="479" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">429待機 / cursor再開</text>
+<rect x="418" y="594" width="300" height="162" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="418" y="594" width="4" height="162" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="442" y="619" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00IDNoMTFsNSA1djEzSDRNMTUgM3Y2aDVNMSAxM2gxMm0tNC00IDQgNC00IDQiLz48L2c+PC9zdmc+"/>
+<text x="502" y="638" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">Importer</text>
+<text x="442" y="698" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">形式別parser・出典hash</text>
+<text x="442" y="727" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">明示した対応表を使う</text>
+<rect x="772" y="467" width="300" height="230" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="772" y="467" width="4" height="230" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="796" y="492" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDNoMjBsLTggOXY4bC00IDJWMTJ6Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="856" y="511" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">共通イベント</text>
+<text x="796" y="571" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">workspace / channel</text>
+<text x="796" y="600" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">投稿tsは文字列のまま</text>
+<text x="796" y="629" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">編集・削除・返信を区別</text>
+<text x="796" y="658" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">未知の形式は保留</text>
+<rect x="1126" y="467" width="300" height="230" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="1126" y="467" width="4" height="230" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="1150" y="492" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDRoNWw1IDhoOE0zIDIwaDVsNS04bTQtNCA0IDQtNCA0Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="1210" y="511" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">取り込み確定</text>
+<text x="1150" y="571" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">受信イベント＋投稿更新</text>
+<text x="1150" y="600" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">履歴＋次のジョブを作成</text>
+<text x="1150" y="629" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">checkpointも同時に確定</text>
+<text x="1150" y="658" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">失敗ならまとめて戻す</text>
+<rect x="1480" y="467" width="376" height="230" fill="white" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="1480" y="467" width="4" height="230" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="1504" y="492" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI5IiByeT0iMyIvPjxwYXRoIGQ9Ik0zIDV2MTRjMCA0IDE4IDQgMTggMFY1TTMgMTJjMCA0IDE4IDQgMTggMCIvPjwvZz48L3N2Zz4="/>
+<text x="1564" y="511" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">DB・検索索引</text>
+<text x="1504" y="571" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">投稿とスレッド / revisions</text>
+<text x="1504" y="600" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">取得記録 / inbox / jobs</text>
+<text x="1504" y="629" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">保持・削除の状態</text>
+<text x="1504" y="658" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">認可ポリシー</text>
+<image x="425" y="802" width="32" height="32" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNBQTZCMTkiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTkgN3YxME0xNSA3djEwIi8+PC9nPjwvc3ZnPg=="/>
+<text x="470" y="814" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#AA6B19">不明な対応先・形式は、取り込まず保留</text>
+<text x="470" y="843" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">元ファイル・理由を残し、対応表を確認して再処理。</text>
+<image x="1490" y="763" width="32" height="32" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHBhdGggZD0iTTcgNi41aC4xTTcgMTcuNWguMU0xMiA2LjVoNU0xMiAxNy41aDUiLz48L2c+PC9zdmc+"/>
+<text x="1535" y="773" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#172F40">Workerで重い処理を後から実行</text>
+<text x="1535" y="804" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#536A79">添付取得・暗号化 / embedding生成</text>
+<text x="1535" y="832" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#536A79">再試行 / 保持期限 / 添付削除の確認</text>
+<rect x="64" y="926" width="552" height="170" fill="#EDF7F5" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="64" y="926" width="4" height="170" fill="#087F83" stroke="none" stroke-width="1.3"/>
+<image x="88" y="951" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdGODMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0ibTYgMTIgNCA0IDgtOCIvPjwvZz48L3N2Zz4="/>
+<text x="148" y="970" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">同じ投稿を、二重に増やさない</text>
+<text x="88" y="1030" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">同一キー・同一内容の再送は冪等に処理。</text>
+<text x="88" y="1059" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">見た目の本文だけで別投稿をまとめない。</text>
+<rect x="652" y="926" width="552" height="170" fill="#EFF5FB" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="652" y="926" width="4" height="170" fill="#346EA6" stroke="none" stroke-width="1.3"/>
+<image x="676" y="951" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDdhMTAgMTAgMCAxIDEtMSA5TTEgMnY2aDZNMTIgNnY2bDUgMyIvPjwvZz48L3N2Zz4="/>
+<text x="736" y="970" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">古いログで、編集を巻き戻さない</text>
+<text x="676" y="1030" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">取得した時刻ではなく、元の版を比較する。</text>
+<text x="676" y="1059" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">異なる版・情報量は失わず記録する。</text>
+<rect x="1240" y="926" width="616" height="170" fill="#FCF6E9" stroke="#CCD8DF" stroke-width="1.3"/>
+<rect x="1240" y="926" width="4" height="170" fill="#AA6B19" stroke="none" stroke-width="1.3"/>
+<image x="1264" y="951" width="42" height="42" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNBQTZCMTkiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDZoMThNOCA2VjJoOHY0TTUgNmwxIDE2aDEybDEtMTZNMTAgMTB2OE0xNCAxMHY4Ii8+PC9nPjwvc3ZnPg=="/>
+<text x="1324" y="970" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#172F40">削除した投稿を、再登場させない</text>
+<text x="1264" y="1030" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">tombstoneで遅い取り込みを拒否する。</text>
+<text x="1264" y="1059" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#536A79">添付・索引も削除し、完了確認まで追跡する。</text>
+<text x="64" y="882" font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#536A79">Events / Socket Modeは受信方式の候補。履歴の再取得だけで、Slack上の削除をすべて検知できるとは扱わない。</text>
+</svg>

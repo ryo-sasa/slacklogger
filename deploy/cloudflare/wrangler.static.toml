@@ -1,0 +1,23 @@
+# Reviewed staging artifact: public UI shell only, private/auth routes stay 503.
+# Deployment is a separate, explicitly authorized operation.
+name = "slacklogger"
+main = "worker.mjs"
+compatibility_date = "2026-10-08"
+workers_dev = true
+preview_urls = false
+send_metrics = false
+
+[assets]
+directory = "../../apps/slacklogger/web-ui"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "none"
+html_handling = "none"
+
+[vars]
+PUBLIC_ORIGIN = "https://slacklogger.team-logbook.workers.dev"
+PRIVATE_PROXY_ENABLED = "false"
+PRIVATE_ORIGIN = "http://rust-web-entry.invalid:8080"
+
+[observability]
+enabled = false

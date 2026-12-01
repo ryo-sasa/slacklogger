@@ -1,0 +1,154 @@
+{
+  "pages": [
+    {
+      "page": "system-map",
+      "nodes": 202,
+      "edges": 29,
+      "unrelated_card_crossings": 0
+    }
+  ],
+  "page_count": 1,
+  "relationships": [
+    {
+      "source": "system-map-24",
+      "target": "system-map-48",
+      "label": "HTTPS / 認可付きAPI",
+      "color": "#346EA6"
+    },
+    {
+      "source": "system-map-52",
+      "target": "system-map-30",
+      "label": "HTTPS / 履歴・返信取得",
+      "color": "#087B80"
+    },
+    {
+      "source": "system-map-56",
+      "target": "system-map-36",
+      "label": "原本を読取 / ローカルI/O",
+      "color": "#087B80"
+    },
+    {
+      "source": "system-map-45",
+      "target": "system-map-70",
+      "label": "SQLx / SQL読書き",
+      "color": "#087B80"
+    },
+    {
+      "source": "system-map-45",
+      "target": "system-map-65",
+      "label": "ローカル推論 / 本文・検索語",
+      "color": "#087B80"
+    },
+    {
+      "source": "system-map-45",
+      "target": "system-map-84",
+      "label": "暗号化保存 / 認可後に復号",
+      "color": "#087B80"
+    },
+    {
+      "source": "system-map-45",
+      "target": "system-map-97",
+      "label": "用途別の秘密取得 / HTTPS・最小権限token（Slack・DB接続・添付鍵）",
+      "color": "#AE6719"
+    },
+    {
+      "source": "system-map-70",
+      "target": "system-map-97",
+      "label": "B / HTTPS / DB主鍵取得 / Bao token提示",
+      "color": "#AE6719"
+    },
+    {
+      "source": "system-map-89",
+      "target": "system-map-111",
+      "label": "TPM署名 / HTTPS認証",
+      "color": "#7953A2"
+    },
+    {
+      "source": "system-map-111",
+      "target": "system-map-97",
+      "label": "A / AWS SDKへ短期資格情報を返す（メモリ利用）",
+      "color": "#7953A2"
+    },
+    {
+      "source": "system-map-89",
+      "target": "system-map-97",
+      "label": "B / cert login / 短命Bao token / 発行・更新",
+      "color": "#7953A2"
+    },
+    {
+      "source": "system-map-89",
+      "target": "system-map-70",
+      "label": "B / 短命Bao tokenを限定領域へ配布 / pg_tdeはsecret_token_pathから読取",
+      "color": "#7953A2"
+    },
+    {
+      "source": "system-map-97",
+      "target": "system-map-116",
+      "label": "A / HTTPS / Auto Unseal",
+      "color": "#AE6719"
+    },
+    {
+      "source": "system-map-116",
+      "target": "system-map-123",
+      "label": "KMS操作監査",
+      "color": "#346EA6"
+    },
+    {
+      "source": "system-map-111",
+      "target": "system-map-123",
+      "label": "認証監査",
+      "color": "#346EA6"
+    },
+    {
+      "source": "system-map-127",
+      "target": "system-map-18",
+      "label": "起動監督",
+      "color": "#7A8790"
+    },
+    {
+      "source": "system-map-45",
+      "target": "system-map-133",
+      "label": "health・処理状況",
+      "color": "#7A8790"
+    },
+    {
+      "source": "system-map-139",
+      "target": "system-map-70",
+      "label": "DB / WAL取得",
+      "color": "#456B93"
+    },
+    {
+      "source": "system-map-139",
+      "target": "system-map-84",
+      "label": "添付を取得",
+      "color": "#456B93"
+    },
+    {
+      "source": "system-map-139",
+      "target": "system-map-97",
+      "label": "Bao snapshot / 鍵の版情報を取得",
+      "color": "#456B93"
+    },
+    {
+      "source": "system-map-139",
+      "target": "system-map-146",
+      "label": "暗号文の世代保存 / N・Eを区別",
+      "color": "#456B93"
+    },
+    {
+      "source": "system-map-146",
+      "target": "system-map-153",
+      "label": "N / Eの対応するバックアップを復元",
+      "color": "#456B93"
+    },
+    {
+      "source": "system-map-159",
+      "target": "system-map-153",
+      "label": "Eの復号 / に使用",
+      "color": "#AE6719"
+    }
+  ],
+  "typography_and_line_crossings": "pass",
+  "drawio_export": "pass",
+  "external_assets": false
+}

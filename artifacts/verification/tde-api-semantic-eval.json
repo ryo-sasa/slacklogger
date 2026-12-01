@@ -1,0 +1,66 @@
+{
+  "storage": "Percona PG17 + pg_tde + local OpenBao",
+  "model": "intfloat/multilingual-e5-small",
+  "queries": 10,
+  "top1_hits": 10,
+  "cross_workspace_http": 404,
+  "status": {
+    "channel_count": 1,
+    "message_count": 23,
+    "pending_jobs": 0,
+    "semantic_ready": true,
+    "mode": "literal+semantic"
+  },
+  "results": [
+    {
+      "query_id": "semantic-query-01",
+      "expected_rank": 1,
+      "elapsed_ms": 79.676
+    },
+    {
+      "query_id": "semantic-query-02",
+      "expected_rank": 1,
+      "elapsed_ms": 126.099
+    },
+    {
+      "query_id": "semantic-query-03",
+      "expected_rank": 1,
+      "elapsed_ms": 120.25
+    },
+    {
+      "query_id": "semantic-query-04",
+      "expected_rank": 1,
+      "elapsed_ms": 107.682
+    },
+    {
+      "query_id": "semantic-query-05",
+      "expected_rank": 1,
+      "elapsed_ms": 112.739
+    },
+    {
+      "query_id": "semantic-query-06",
+      "expected_rank": 1,
+      "elapsed_ms": 113.415
+    },
+    {
+      "query_id": "semantic-query-07",
+      "expected_rank": 1,
+      "elapsed_ms": 107.895
+    },
+    {
+      "query_id": "semantic-query-08",
+      "expected_rank": 1,
+      "elapsed_ms": 103.571
+    },
+    {
+      "query_id": "semantic-query-09",
+      "expected_rank": 1,
+      "elapsed_ms": 111.87
+    },
+    {
+      "query_id": "semantic-query-10",
+      "expected_rank": 1,
+      "elapsed_ms": 104.787
+    }
+  ]
+}

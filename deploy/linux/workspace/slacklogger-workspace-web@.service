@@ -1,0 +1,28 @@
+# NOT INSTALLED. User-manager template; %i is a reviewed immutable release ID.
+# Stage/verify the release and private config before any installation/start.
+# Does not enable Windows/WSL boot and does not depend on system-manager units.
+[Unit]
+Description=SlackLogger workspace Web (%i)
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/slacklogger/workspace/releases/%i
+ExecStartPre=/usr/bin/sha256sum --check --status /srv/slacklogger/workspace/releases/%i/binaries.sha256
+ExecStartPre=/srv/slacklogger/workspace/releases/%i/bin/slacklogger-web --config /srv/slacklogger/workspace/config/%i/web.json check
+ExecStart=/srv/slacklogger/workspace/releases/%i/bin/slacklogger-web --config /srv/slacklogger/workspace/config/%i/web.json serve
+Restart=on-failure
+RestartSec=60s
+TimeoutStopSec=20s
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+LimitCORE=0
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=64
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=default.target

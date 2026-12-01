@@ -1,0 +1,831 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" version="31.1.5" type="device">
+  <diagram id="system-map" name="01 SlackLogger システム構成・接続関係図">
+    <mxGraphModel dx="3000" dy="2400" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2400" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system-map-1" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=none;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="0" width="3000" height="2400" />
+        </mxCell>
+        <mxCell id="system-map-15" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#F4F8FA;strokeColor=#AFBFCA;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="480" y="235" width="1850" height="1665" />
+        </mxCell>
+        <mxCell id="system-map-18" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#EEF4F7;strokeColor=#AFBFCA;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="520" y="340" width="1250" height="1520" />
+        </mxCell>
+        <mxCell id="system-map-21" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#FCF6EE;strokeColor=#AFBFCA;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2390" y="300" width="560" height="1120" />
+        </mxCell>
+        <mxCell id="system-map-45" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#FFFFFF;strokeColor=#AFBFCA;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="550" y="435" width="500" height="775" />
+        </mxCell>
+        <mxCell id="system-map-97" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#FCF5E9;strokeColor=#AFBFCA;strokeWidth=1.3;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1850" y="845" width="440" height="490" />
+        </mxCell>
+        <mxCell id="system-map-4" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#087B80;strokeWidth=2.6;endArrow=block;endFill=1;endSize=7;jumpStyle=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="60" y="177" />
+            <mxPoint as="targetPoint" x="124" y="177" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7953A2;strokeWidth=2.6;endArrow=block;endFill=1;endSize=7;jumpStyle=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="570" y="177" />
+            <mxPoint as="targetPoint" x="634" y="177" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-8" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#AE6719;strokeWidth=2.6;endArrow=block;endFill=1;endSize=7;jumpStyle=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1030" y="177" />
+            <mxPoint as="targetPoint" x="1094" y="177" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-10" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#456B93;strokeWidth=2.6;endArrow=block;endFill=1;endSize=7;jumpStyle=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1530" y="177" />
+            <mxPoint as="targetPoint" x="1594" y="177" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-12" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7A8790;strokeWidth=2.6;endArrow=block;endFill=1;endSize=7;jumpStyle=none;dashed=1;dashPattern=6 5;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2050" y="177" />
+            <mxPoint as="targetPoint" x="2114" y="177" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-106" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#CCD8DF;strokeWidth=1;endArrow=none;endFill=1;endSize=7;jumpStyle=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1880" y="1135" />
+            <mxPoint as="targetPoint" x="2260" y="1135" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-165" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#346EA6;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.5053191489361702;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.48872180451127817;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-24" target="system-map-48">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="400" y="460" />
+            <mxPoint as="targetPoint" x="580" y="615" />
+            <Array as="points">
+              <mxPoint x="452" y="460" />
+              <mxPoint x="452" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-167" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#087B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.0;exitY=0.48872180451127817;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.6578947368421053;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-52" target="system-map-30">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="580" y="800" />
+            <mxPoint as="targetPoint" x="400" y="800" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-170" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#087B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.0;exitY=0.5263157894736842;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.47368421052631576;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-56" target="system-map-36">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="580" y="990" />
+            <mxPoint as="targetPoint" x="400" y="1120" />
+            <Array as="points">
+              <mxPoint x="455" y="990" />
+              <mxPoint x="455" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-173" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#087B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.5290322580645161;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.24719101123595505;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-45" target="system-map-70">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1050" y="845" />
+            <mxPoint as="targetPoint" x="1160" y="845" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-176" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#087B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.12258064516129032;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.5294117647058824;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-45" target="system-map-65">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1050" y="530" />
+            <mxPoint as="targetPoint" x="1210" y="530" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-179" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#087B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.9161290322580645;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.49382716049382713;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-45" target="system-map-84">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1050" y="1145" />
+            <mxPoint as="targetPoint" x="1160" y="1390" />
+            <Array as="points">
+              <mxPoint x="1100" y="1145" />
+              <mxPoint x="1100" y="1390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-182" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#AE6719;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.34838709677419355;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.11224489795918367;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-45" target="system-map-97">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1050" y="705" />
+            <mxPoint as="targetPoint" x="1850" y="900" />
+            <Array as="points">
+              <mxPoint x="1795" y="705" />
+              <mxPoint x="1795" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-184" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#AE6719;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.6853932584269663;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.3979591836734694;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-70" target="system-map-97">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1720" y="1040" />
+            <mxPoint as="targetPoint" x="1850" y="1040" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-188" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7953A2;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.3888888888888889;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.43243243243243246;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-89" target="system-map-111">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2290" y="520" />
+            <mxPoint as="targetPoint" x="2430" y="520" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-191" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7953A2;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.7045454545454546;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-111" target="system-map-97">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2670" y="625" />
+            <mxPoint as="targetPoint" x="2160" y="845" />
+            <Array as="points">
+              <mxPoint x="2670" y="754" />
+              <mxPoint x="2160" y="754" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-193" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7953A2;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.13636363636363635;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.13636363636363635;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-89" target="system-map-97">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1910" y="685" />
+            <mxPoint as="targetPoint" x="1910" y="845" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-197" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7953A2;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.0;exitY=0.6851851851851852;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.12359550561797752;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-89" target="system-map-70">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1850" y="600" />
+            <mxPoint as="targetPoint" x="1720" y="790" />
+            <Array as="points">
+              <mxPoint x="1760" y="600" />
+              <mxPoint x="1760" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-200" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#AE6719;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.28775510204081634;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.5272727272727272;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-97" target="system-map-116">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2290" y="986" />
+            <mxPoint as="targetPoint" x="2430" y="986" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-203" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#346EA6;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-116" target="system-map-123">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2670" y="1090" />
+            <mxPoint as="targetPoint" x="2670" y="1240" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-205" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#346EA6;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.4594594594594595;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.49295774647887325;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-111" target="system-map-123">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2910" y="525" />
+            <mxPoint as="targetPoint" x="2910" y="1310" />
+            <Array as="points">
+              <mxPoint x="2930" y="525" />
+              <mxPoint x="2930" y="1310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-207" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7A8790;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;dashed=1;dashPattern=6 5;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.7697368421052632;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-127" target="system-map-18">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1850" y="1510" />
+            <mxPoint as="targetPoint" x="1770" y="1510" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-209" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#7A8790;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;dashed=1;dashPattern=6 5;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-45" target="system-map-133">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="800" y="1210" />
+            <mxPoint as="targetPoint" x="800" y="1640" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-211" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#456B93;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.0;exitY=0.23809523809523808;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.8651685393258427;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-139" target="system-map-70">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1160" y="1690" />
+            <mxPoint as="targetPoint" x="1160" y="1120" />
+            <Array as="points">
+              <mxPoint x="1130" y="1690" />
+              <mxPoint x="1130" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-213" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#456B93;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-139" target="system-map-84">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1440" y="1640" />
+            <mxPoint as="targetPoint" x="1440" y="1472" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-215" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#456B93;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.23809523809523808;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.826530612244898;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-139" target="system-map-97">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1720" y="1690" />
+            <mxPoint as="targetPoint" x="2290" y="1250" />
+            <Array as="points">
+              <mxPoint x="2320" y="1690" />
+              <mxPoint x="2320" y="1250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-217" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#456B93;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=1.0;exitY=0.7142857142857143;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.4583333333333333;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-139" target="system-map-146">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1720" y="1790" />
+            <mxPoint as="targetPoint" x="2410" y="1790" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-219" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#456B93;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.2222222222222222;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-146" target="system-map-153">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2530" y="1920" />
+            <mxPoint as="targetPoint" x="2070" y="2070" />
+            <Array as="points">
+              <mxPoint x="2530" y="1990" />
+              <mxPoint x="2070" y="1990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-221" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#AE6719;strokeWidth=2.5;endArrow=block;endFill=1;endSize=7;jumpStyle=none;exitX=0.0;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="system-map-159" target="system-map-153">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="2410" y="2180" />
+            <mxPoint as="targetPoint" x="2290" y="2180" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-map-2" value="SlackLogger システム構成・接続関係図" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=43;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="38" width="2500" height="62.35" />
+        </mxCell>
+        <mxCell id="system-map-3" value="目標構成｜枠＝配置先・プログラムの境界　矢印＝接続元から接続先への依存・要求（時系列ではない）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=22;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="103" width="2800" height="31.9" />
+        </mxCell>
+        <mxCell id="system-map-5" value="データ・SQL・ファイル" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="142" y="158" width="420" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-7" value="認証・資格情報" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="652" y="158" width="420" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-9" value="暗号鍵の取得・解除" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1112" y="158" width="420" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-11" value="バックアップ・復元" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#456B93;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1612" y="158" width="420" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-13" value="起動監督・監視" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#7A8790;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2132" y="158" width="420" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-14" value="破線枠：配置未確定" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2580" y="158" width="360" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-16" value="共有PC / Windows host" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=26;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="502" y="249" width="1806" height="37.699999999999996" />
+        </mxCell>
+        <mxCell id="system-map-17" value="本文・DB・添付・検索はこの端末側に置く。AWSへ本文を送る構成ではない。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="502" y="289" width="1806" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-19" value="WSL2 / Linux filesystem" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=26;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="542" y="354" width="1206" height="37.699999999999996" />
+        </mxCell>
+        <mxCell id="system-map-20" value="Rustアプリ・PostgreSQL・ローカルモデル・FileStore・backup" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="542" y="394" width="1206" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-22" value="AWS account" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=26;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2412" y="314" width="516" height="37.699999999999996" />
+        </mxCell>
+        <mxCell id="system-map-23" value="鍵の解除・機械認証・監査" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2412" y="354" width="516" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-24" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="365" width="340" height="188" />
+        </mxCell>
+        <mxCell id="system-map-25" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjMiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNCIvPjxwYXRoIGQ9Ik04IDIyaDhNMTIgMTd2NU0yIDdoMjAiLz48L2c+PC9zdmc+;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="82" y="388" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-26" value="ブラウザ / UI" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="144" y="387" width="237" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-27" value="個人認証（本番方式は未選定）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="450" width="294" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-28" value="一覧・スレッド・検索" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="477" width="294" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-29" value="添付の閲覧" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="504" width="294" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-30" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="675" width="340" height="190" />
+        </mxCell>
+        <mxCell id="system-map-31" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDNoMTh2MTNIMTBsLTYgNXYtNUgzeiIvPjxwYXRoIGQ9Ik03IDdoMTBNNyAxMWg3Ii8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="82" y="698" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-32" value="Slack SaaS" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="144" y="697" width="237" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-33" value="Web API：履歴・返信" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="760" width="294" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-34" value="Events受信方式は候補" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="789" width="294" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-35" value="Slack tokenで取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="818" width="294" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-36" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1030" width="340" height="190" />
+        </mxCell>
+        <mxCell id="system-map-37" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNDZFQTYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDZWNGg4bDIgM2gxMHYxNEgyeiIvPjxwYXRoIGQ9Ik0yIDEwaDIwIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="82" y="1053" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-38" value="過去ログの原本" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="144" y="1052" width="237" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-39" value="ZIP / JSON / Excel" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="1115" width="294" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-40" value="ローカルstaging" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="1144" width="294" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-41" value="出典・明示mapping" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="83" y="1173" width="294" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-42" value="原本は残す。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="1265" width="335" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-43" value="不明な対応先・異版は保留。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="1292" width="335" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-44" value="単なる本文一致で統合しない。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="1319" width="335" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-46" value="SlackLogger / Rust" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=26;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="572" y="449" width="456" height="37.699999999999996" />
+        </mxCell>
+        <mxCell id="system-map-47" value="同じコードベースの実行モード・内部責務" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="572" y="489" width="456" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-48" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="550" width="440" height="133" />
+        </mxCell>
+        <mxCell id="system-map-49" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHBhdGggZD0iTTcgNi41aC4xTTcgMTcuNWguMU0xMiA2LjVoNU0xMiAxNy41aDUiLz48L2c+PC9zdmc+;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="602" y="573" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-50" value="Archive API / axum" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="664" y="572" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-51" value="session・チャンネル認可 / 検索 / 配信" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="603" y="635" width="394" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-52" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="735" width="440" height="133" />
+        </mxCell>
+        <mxCell id="system-map-53" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yMCA3QTkgOSAwIDAgMCA0IDVMMiA4bTAtNXY1aDVNNCAxN2E5IDkgMCAwIDAgMTYgMmwyLTNtMCA1di01aC01Ii8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="602" y="758" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-54" value="Collector" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="664" y="757" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-55" value="Slack履歴・差分 / cursor / 再試行" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="603" y="820" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-56" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="920" width="440" height="133" />
+        </mxCell>
+        <mxCell id="system-map-57" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00IDNoMTFsNSA1djEzSDRNMTUgM3Y2aDVNMSAxM2gxMm0tNC00IDQgNC00IDQiLz48L2c+PC9zdmc+;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="602" y="943" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-58" value="Importer / Ingest" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="664" y="942" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-59" value="形式変換・版管理 / 冪等更新 / 保留" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="603" y="1005" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-60" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="1100" width="440" height="90" />
+        </mxCell>
+        <mxCell id="system-map-61" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3Ii8+PHBhdGggZD0iTTcgNi41aC4xTTcgMTcuNWguMU0xMiA2LjVoNU0xMiAxNy41aDUiLz48L2c+PC9zdmc+;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="602" y="1123" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-62" value="Worker" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="664" y="1122" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-63" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="603" y="1185" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-64" value="添付・embedding・保持・削除" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="666" y="1150" width="330" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-65" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1210" y="440" width="510" height="170" />
+        </mxCell>
+        <mxCell id="system-map-66" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iNCIgcj0iMyIvPjxjaXJjbGUgY3g9IjQiIGN5PSIxOSIgcj0iMyIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMTkiIHI9IjMiLz48cGF0aCBkPSJtMTAgNy01IDltOS05IDUgOU03IDE5aDEwIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1232" y="463" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-67" value="ローカル埋め込みモデル" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1294" y="462" width="407" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-68" value="EmbeddingProvider / 本文・検索語をvector化" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1233" y="525" width="464" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-69" value="モデル・revisionを固定し、外部AIへ送信しない" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1233" y="552" width="464" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-70" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1160" y="735" width="560" height="445" />
+        </mxCell>
+        <mxCell id="system-map-71" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI5IiByeT0iMyIvPjxwYXRoIGQ9Ik0zIDV2MTRjMCA0IDE4IDQgMTggMFY1TTMgMTJjMCA0IDE4IDQgMTggMCIvPjwvZz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1182" y="758" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-72" value="PostgreSQL + pg_tde" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1244" y="757" width="457" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-73" value="messages / revisions / event_inbox" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="820" width="514" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-74" value="権限・membership / jobs / checkpoints" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="849" width="514" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-75" value="pg_trgm（通常検索） / pgvector（意味検索）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="878" width="514" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-76" value="files / object参照 / tombstones（削除記録）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="907" width="514" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-77" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#CCD8DF;strokeColor=none;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1185" y="935" width="510" height="1" />
+        </mxCell>
+        <mxCell id="system-map-78" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNBRTY3MTkiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjQiIHk9IjEwIiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiLz48cGF0aCBkPSJNNyAxMFY2YTUgNSAwIDAgMSAxMCAwdjRNMTIgMTR2NCIvPjwvZz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1185" y="960" width="35" height="35" />
+        </mxCell>
+        <mxCell id="system-map-79" value="pg_tde / 保存時の暗号化" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=23;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1235" y="954" width="455" height="33.35" />
+        </mxCell>
+        <mxCell id="system-map-80" value="OpenBaoのDB主鍵 → DB内部鍵を保護" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1185" y="1000" width="510" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-81" value="DB内部鍵 → 対象テーブル・索引を暗号化" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1185" y="1029" width="510" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-82" value="PGDATA / WALはLinux側に保存" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1185" y="1058" width="510" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-83" value="WAL暗号化は対応版・設定で有効化" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1185" y="1087" width="510" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-84" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1160" y="1310" width="560" height="162" />
+        </mxCell>
+        <mxCell id="system-map-85" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwODdCODAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDZWNGg4bDIgM2gxMHYxNEgyeiIvPjxwYXRoIGQ9Ik0yIDEwaDIwIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1182" y="1333" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-86" value="FileStore / 暗号化object" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1244" y="1332" width="457" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-87" value="添付・旧原本 / 完全性検証 / ファイル参照" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="1395" width="514" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-88" value="DB鍵とは別用途の添付鍵（本番形式は未確定）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="1423" width="514" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-89" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1850" y="415" width="440" height="270" />
+        </mxCell>
+        <mxCell id="system-map-90" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM3OTUzQTIiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIvPjxyZWN0IHg9IjkiIHk9IjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cGF0aCBkPSJNOCAxdjRNMTYgMXY0TTggMTl2NE0xNiAxOXY0TTEgOGg0TTEgMTZoNE0xOSA4aDRNMTkgMTZoNCIvPjwvZz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1872" y="438" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-91" value="Windows TPM / Helper" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1934" y="437" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-92" value="K01：AWS認証用の非exportable鍵" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="500" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-93" value="K02：OpenBao認証用の別鍵" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="527" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-94" value="CNG・証明書 / aws_signing_helper" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="554" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-95" value="cert login・短命tokenの更新/配布" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="581" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-96" value="認証されたOS境界の受け渡しを検証" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="608" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-98" value="OpenBao" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=26;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1872" y="859" width="396" height="37.699999999999996" />
+        </mxCell>
+        <mxCell id="system-map-99" value="端末側の鍵・秘密管理 / P1・P2は未選定" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1872" y="899" width="396" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-100" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNBRTY3MTkiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjUiLz48cGF0aCBkPSJNMTIgN3YxME03IDEyaDEwTTUgNWgxTTE4IDE5aDEiLz48L2c+PC9zdmc+;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="943" width="43" height="43" />
+        </mxCell>
+        <mxCell id="system-map-101" value="暗号化された保存領域" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=22;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1940" y="937" width="320" height="31.9" />
+        </mxCell>
+        <mxCell id="system-map-102" value="K07：pg_tde主鍵と旧バージョン" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1000" width="380" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-103" value="K12：添付用の用途別鍵" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1029" width="380" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-104" value="K10：Slack API token" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1058" width="380" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-105" value="K11：DB接続資格情報" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1087" width="380" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-107" value="KMSで保護される内部鍵階層" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1154" width="380" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-108" value="cert auth / policy / 短命Bao token" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1181" width="380" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-109" value="DB用tokenは限定一時領域に配布" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1208" width="380" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-110" value="Windows配置 or WSL配置を検証" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1235" width="380" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-111" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2430" y="440" width="480" height="185" />
+        </mxCell>
+        <mxCell id="system-map-112" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/png,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAUKADAAQAAAABAAAAUAAAAAAx4ExPAAADxElEQVR4Ae1bTWsTQRjeTTetpI1Nq2JAKVI9+APaepDgBxTEj6JoEfz2JB4E7cWDUGl78aRFRdGDqMUeBEFsPWlFaEUw/QstWKmkVJPW1CjmY33Tgc1+NNnZmdnd7GZKDzPzPu87z/M+s5vd0IozHYeFWvoJ1JLYolYu2O+Oc4e5wz7rAD/SPjPUIIc7bGiJzxa4wz4z1CCHO2xoic8WuMM+M9QghztsaInPFiQcPdHhm6HdHThIFzGZT9OJqwOmBLCOdPWrBZ2YJLEcRm2b7Txi2j+3AO3xMcytsRzGrOUJWM0JtnCkTQ0UJal+e1vdhhZBFvLJ1L+ZOTmXM81yGMBGsLR5Y8ul003dMXFdgyJA/vN35d1k6vFobuGHsuj6gFpwQGy9fLb51FGxPghi8j9T2a/zMAhu21rXGgn3dDcd2Ls8+jr5cEQoyK6rBQK0gjfduAKqhEIhPT6x9ORl9tt3RVWwbUvkYm/44L7IhV4Qvzh0Vwm5OKC6aTXu2QVq5Xx+4fqtxYFhtVqQlJ2bh0UIAQBgAHZRp7I1leD1J4ufzMn7z35//KxU1A0gBABYRGBd1PkpleCGnTuA8cr4RGXeCIDAlZEORKkEB8KNQDG/9KsyUQRA4MpIB6JUgh3gx3yLmhNM+7HExAHTR3/dewvC6xYxmXCHMRvFFGbVK6t4NVnusLobZcbR2/2hWKcSLF2BssnTcvuXN5CVmYon+oaUdIcHJDcttVoNXVHUTI2TVUAo1mWMOLZCIhiRm+3qEdSWmqpdTUMm6+SVzog2oLtWdTBdVJtadkYuWKMW6qvFl93O/QCFYHbkMb3ChFXmxVKwGJTge4/wof2wZfrth9SjF3K2+BWP7ihWJmR3lKVgUBs5fwIxRgP0Ymi3Bkv1WQpG3iauDQKD6J1+mCLB6qPoutssBQuStppuqhhhuL1Z6oK6fUpJ/IGWIn7eWkh40W8+cwy8RcH02Hs9Cu+jS5/FdM5SMBxguVCInDsODJeev0o9GEFUTQ2kNM1SQ1g+S8OXdcl7T9H2MICpJSrOgFk6XI5xyUBRXPNJq1yiHevsBZfk2cGXuibLI01NxokCFIKr4JZL0CHyI+361UigFlJIHM5MxovvRujX+raZqWnrScwySBxO9A0y29/xQiQOO06S5YY1J9jCkTZ9QmRphG21sByGv/myjQCzwpgkRf7PlsxaXp2FsI50dVInY8UFk/XNO1ncYe94RcaUO0zWN+9kcYe94xUZU+4wWd+8k8Ud9o5XZEy5w2R9804Wd9g7XpEx/Q/Q/Omqhll/CgAAAABJRU5ErkJggg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2452" y="463" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-113" value="IAM Roles Anywhere" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2514" y="462" width="377" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-114" value="CA / Trust Anchor / profile / IAM role" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="525" width="434" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-115" value="TPM署名・証明書からAWS STSの短期資格を取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="552" width="434" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-116" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2430" y="870" width="480" height="220" />
+        </mxCell>
+        <mxCell id="system-map-117" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/png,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;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2452" y="893" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-118" value="AWS KMS" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2514" y="892" width="377" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-119" value="K04：KMS seal key" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="955" width="434" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-120" value="OpenBaoの内部鍵階層を保護" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="983" width="434" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-121" value="Slack本文を直接暗号化する鍵ではない" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="1011" width="434" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-122" value="DBの各SQLごとの復号には使わない" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="1039" width="434" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-123" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2430" y="1240" width="480" height="142" />
+        </mxCell>
+        <mxCell id="system-map-124" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/png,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;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2452" y="1263" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-125" value="AWS CloudTrail" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2514" y="1262" width="377" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-126" value="認証・KMS鍵操作の監査（本文は送らない）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2453" y="1325" width="434" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-127" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1850" y="1420" width="440" height="180" />
+        </mxCell>
+        <mxCell id="system-map-128" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM3QTg3OTAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAxdjExTTYgNWExMCAxMCAwIDEgMCAxMiAwIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1872" y="1443" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-129" value="Windows起動監督" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1934" y="1442" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-130" value="WSL distro・systemd起動 / readiness" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="1505" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-131" value="鍵 → DB → アプリの依存を管理" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="1532" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-132" value="解除不能なら停止・再試行" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="1559" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-133" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="550" y="1640" width="500" height="190" />
+        </mxCell>
+        <mxCell id="system-map-134" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM3QTg3OTAiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00IDJoMTZ2MjBINHpNOCA2aDhNOCAxMWg4TTggMTZoNSIvPjwvZz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="572" y="1663" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-135" value="監視・運用ログ" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="634" y="1662" width="397" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-136" value="稼働状態 / 遅延 / token期限 / backup結果" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="573" y="1725" width="454" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-137" value="本文・検索語・資格情報をログへ出さない" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="573" y="1752" width="454" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-138" value="保存先・通知先の本番運用は要確定" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="573" y="1779" width="454" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-139" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1160" y="1640" width="560" height="210" />
+        </mxCell>
+        <mxCell id="system-map-140" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM0NTZCOTMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDdoMTh2MTVIM3pNMiAyaDIwdjVIMnpNOSAxMWg2TTEyIDExdjZtLTMtMyAzIDMgMy0zIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1182" y="1663" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-141" value="Backup / Restore" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1244" y="1662" width="457" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-142" value="N：DB物理・WAL・添付・Bao snapshot" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="1725" width="514" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-143" value="E：論理export・添付を即時暗号化" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="1752" width="514" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-144" value="manifest・最新削除台帳を含める" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="1779" width="514" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-145" value="復旧用公開鍵のみ本体へ配置" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1183" y="1806" width="514" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-146" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2410" y="1680" width="540" height="240" />
+        </mxCell>
+        <mxCell id="system-map-147" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM0NTZCOTMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDdoMTh2MTVIM3pNMiAyaDIwdjVIMnpNOSAxMWg2TTEyIDExdjZtLTMtMyAzIDMgMy0zIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2432" y="1703" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-148" value="端末外バックアップ保管" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2494" y="1702" width="437" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-149" value="N：通常のKMS・Bao鍵を使う復元用" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="1765" width="494" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-150" value="E：元AWS・元TPMに依存しない復旧用" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="1794" width="494" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-151" value="保存先製品は未確定 / 故障領域を分ける" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="1823" width="494" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-152" value="Eでは暗号文と復旧秘密を別保管" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="1852" width="494" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-153" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1850" y="2070" width="440" height="200" />
+        </mxCell>
+        <mxCell id="system-map-154" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM0NTZCOTMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDVoMTh2MTdIM3pNNyAyaDEwTTcgMTNsNS01IDUgNU0xMiA4djExIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1872" y="2093" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-155" value="障害時の新規復元先" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1934" y="2092" width="337" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-156" value="新しいDB / OpenBao / アプリ" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="2155" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-157" value="隔離 → 削除台帳適用 → 整合性検証" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="2182" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-158" value="対象scopeを確認してから閲覧再開" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1873" y="2209" width="394" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-159" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=white;strokeColor=#CCD8DF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2410" y="2070" width="540" height="200" />
+        </mxCell>
+        <mxCell id="system-map-160" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNBRTY3MTkiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjciIGN5PSI4IiByPSI1Ii8+PHBhdGggZD0ibTExIDEyIDEwIDEwbS01LTUgMy0zbS02IDAgMy0zIi8+PC9nPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2432" y="2093" width="44" height="44" />
+        </mxCell>
+        <mxCell id="system-map-161" value="PC外の独立復旧秘密鍵" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=25;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2494" y="2092" width="437" height="36.25" />
+        </mxCell>
+        <mxCell id="system-map-162" value="K15：元PC・OpenBao・AWSに依存しない保管" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="2155" width="494" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-163" value="復旧時にだけ独立バックアップを解除" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="2183" width="494" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-164" value="本体には秘密鍵を置かない" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2433" y="2211" width="494" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-166" value="HTTPS / 認可付きAPI" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=15;fontColor=#346EA6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="407" y="630" width="171" height="21.75" />
+        </mxCell>
+        <mxCell id="system-map-168" value="HTTPS" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="737" width="148" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-169" value="履歴・返信取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="763" width="148" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-171" value="原本を読取" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="425" y="1160" width="150" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-172" value="ローカルI/O" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="425" y="1186" width="150" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-174" value="SQLx" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1061" y="774" width="98" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-175" value="SQL読書き" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1061" y="800" width="98" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-177" value="ローカル推論" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1062" y="461" width="146" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-178" value="本文・検索語" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1062" y="487" width="146" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-180" value="暗号化保存" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="1273" width="159" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-181" value="認可後に復号" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#087B80;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="1299" width="159" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-183" value="用途別の秘密取得 / HTTPS・最小権限token（Slack・DB接続・添付鍵）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="673" width="675" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-185" value="B / HTTPS" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1730" y="933" width="119" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-186" value="DB主鍵取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1730" y="958" width="119" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-187" value="Bao token提示" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1730" y="983" width="119" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-189" value="TPM署名" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2300" y="452" width="126" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-190" value="HTTPS認証" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2300" y="478" width="126" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-192" value="A / AWS SDKへ短期資格情報を返す（メモリ利用）" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2190" y="714" width="670" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-194" value="B / cert login" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1928" y="748" width="205" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-195" value="短命Bao token" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1928" y="773" width="205" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-196" value="発行・更新" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1928" y="798" width="205" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-198" value="B / 短命Bao tokenを限定領域へ配布" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1370" y="612" width="380" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-199" value="pg_tdeはsecret_token_pathから読取" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#7953A2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1370" y="638" width="380" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-201" value="A / HTTPS" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2300" y="917" width="129" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-202" value="Auto Unseal" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2300" y="943" width="129" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-204" value="KMS操作監査" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#346EA6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2690" y="1155" width="213" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-206" value="認証監査" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#346EA6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2780" y="1180" width="138" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-208" value="起動監督" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=16;fontColor=#7A8790;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1745" y="1528" width="100" height="23.2" />
+        </mxCell>
+        <mxCell id="system-map-210" value="health・処理状況" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#7A8790;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="823" y="1520" width="250" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-212" value="DB / WAL取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#456B93;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="972" y="1490" width="149" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-214" value="添付を取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#456B93;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1460" y="1540" width="244" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-216" value="Bao snapshot / 鍵の版情報を取得" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#456B93;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1645" width="427" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-218" value="暗号文の世代保存 / N・Eを区別" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=19;fontColor=#456B93;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1830" y="1745" width="560" height="27.55" />
+        </mxCell>
+        <mxCell id="system-map-220" value="N / Eの対応するバックアップを復元" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=18;fontColor=#456B93;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2065" y="1950" width="590" height="26.099999999999998" />
+        </mxCell>
+        <mxCell id="system-map-222" value="Eの復号" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2304" y="2110" width="103" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-223" value="に使用" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2304" y="2136" width="103" height="24.65" />
+        </mxCell>
+        <mxCell id="system-map-224" value="" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;fillColor=#F6F8FA;strokeColor=none;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1980" width="1690" height="304" />
+        </mxCell>
+        <mxCell id="system-map-225" value="鍵の関係の読み方" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=24;fontColor=#172F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="1998" width="1638" height="34.8" />
+        </mxCell>
+        <mxCell id="system-map-226" value="KMS seal key → OpenBaoの内部鍵階層 → Bao内のDB主鍵 → pg_tde内部鍵 → DB保存データ" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=23;fontColor=#AE6719;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="2046" width="1638" height="33.35" />
+        </mxCell>
+        <mxCell id="system-map-227" value="添付は別用途の鍵で保護。取得時にアプリが認可・復号。TPM鍵は機械の認証用で、本文の暗号鍵ではありません。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="2096" width="1625" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-228" value="これは目標構成。継続取得・汎用旧ログimport・AWS統合・無人起動・TDE復旧は未完成／未実証。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="2141" width="1638" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-229" value="pg_tdeだけでは統計・temp・swap等を保護できません。G05 / F1不合格、R0 NO-GOを維持。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#A84642;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="2181" width="1638" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-230" value="独立復旧：Bao snapshotとrecovery sharesだけでは、喪失したKMS鍵を代替できません。" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=20;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="86" y="2221" width="1638" height="29.0" />
+        </mxCell>
+        <mxCell id="system-map-231" value="静的なシステム構成・配置図 / C4 Deployment・Containerの表現を参考に、鍵の依存関係を併記 / 設計 v1.1 / 2026-09-29" style="rounded=0;html=0;shadow=0;fontFamily=Hiragino Sans;text;strokeColor=none;fillColor=none;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=top;spacing=0;spacingTop=0;fontSize=17;fontColor=#536A79;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="2328" width="2750" height="24.65" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,4 @@
+# SlackLogger 新しく参加したチャンネルの自動登録の特権（固定の補助だけ）。
+# 配置先: /etc/sudoers.d/slacklogger-auto-register（root:root 0440）。置く前に visudo -cf で検査する。
+# 引数のワイルドカードは使わない。引数の検査は補助（/usr/local/libexec/slacklogger/auto-register-priv）の中で行う。
+slackdev ALL=(root) NOPASSWD: /usr/local/libexec/slacklogger/auto-register-priv

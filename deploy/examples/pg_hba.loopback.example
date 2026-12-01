@@ -1,0 +1,9 @@
+# Secret-free loopback-only D0 pg_hba.conf fragment for both clusters.
+# Keep any existing local administrative rules under the cluster owner policy.
+
+local   all             all                                     peer
+host    all             all             127.0.0.1/32            scram-sha-256
+host    all             all             ::1/128                 scram-sha-256
+local   replication     all                                     peer
+host    replication     all             127.0.0.1/32            scram-sha-256
+host    replication     all             ::1/128                 scram-sha-256

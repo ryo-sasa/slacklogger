@@ -1,0 +1,20 @@
+[package]
+name = "archive-sources"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+archive-core.workspace = true
+async-trait.workspace = true
+quick-xml.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+reqwest.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true

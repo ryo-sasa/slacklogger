@@ -1,0 +1,16 @@
+# 監視役（AI、読み取り専用の補助）。Claude Code のログイン後に有効化する。作るだけで、有効化はしない。
+[Unit]
+Description=SlackLogger attachment monitor (AI advisor, read-only tools)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/slack-attachments
+Environment=PATH=%h/.nix-profile/bin:/run/current-system/sw/bin:/usr/bin:/bin
+Environment=PYTHON=@PYTHON@
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/bin/sh %h/slack-attachments/code/monitor_haiku.sh
+TimeoutStartSec=900
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/slack-attachments %h/.claude %h/.claude.json

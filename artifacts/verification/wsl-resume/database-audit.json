@@ -1,0 +1,14 @@
+{
+  "source_manifest_files_verified": 104,
+  "databases": {
+    "pg16": {
+      "migrations_verified": 6,
+      "registry_direct_mutation_denied": true
+    },
+    "tde": {
+      "migrations_verified": 6,
+      "registry_direct_mutation_denied": true,
+      "application_tables_total_encrypted": "25:25"
+    }
+  }
+}

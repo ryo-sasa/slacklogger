@@ -1,0 +1,16 @@
+# 最新の暗号化ダンプを、/dev/shm の使い捨ての PostgreSQL 17 へ復元し、全表の行数を照合する。
+# 本番には接続しない。/dev/shm を約 2 GB 使い、終わると消す。結果は ~/.local/state/slacklogger-ops/k22-backup-status.json。
+# 置き方と age の入れ方は slacklogger-k22-backup.service の先頭のコメントのとおり。
+[Unit]
+Description=SlackLogger encrypted dump restore check (scratch PostgreSQL)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/src/slacklogger
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.local/share/slacklogger-ops/age/bin:%h/.nix-profile/bin:/run/current-system/sw/bin:/run/wrappers/bin:/usr/bin:/bin
+ExecStart=/usr/bin/env python3 -B %h/src/slacklogger/scripts/ops/k22_encrypted_dump.py verify
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=40min
+NoNewPrivileges=yes

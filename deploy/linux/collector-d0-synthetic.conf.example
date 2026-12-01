@@ -1,0 +1,19 @@
+# Copy outside Git to the dedicated runtime/config/collector.conf (owner:0600).
+# This is literal KEY=value data, NOT shell or systemd EnvironmentFile syntax.
+# No quotes, interpolation, extra keys or automatic defaults for prerequisites.
+# The frozen binary must implement --d0-synthetic-slack-base-url with its strict
+# D0 guard. Unreplaced placeholders intentionally reject startup.
+D0_PROFILE_REVIEWED=yes
+D0_SYNTHETIC_BASE_URL=http://127.0.0.1:REPLACE_WITH_ISOLATED_MOCK_PORT/api/
+BINARY_SHA256=REPLACE_WITH_FROZEN_BINARY_SHA256
+HOST_NETWORK_NAMESPACE_ID=REPLACE_WITH_HOST_NETNS_DEVICE_AND_INODE
+SLACKLOGGER_SLACK_TEAM_ID=T_SYN_A
+SLACKLOGGER_ARCHIVE_WORKSPACE_ID=11111111-1111-4111-8111-111111111111
+SLACKLOGGER_ARCHIVE_CHANNEL_ID=22222222-2222-4222-8222-222222222222
+INTERVAL_SECONDS=300
+OVERLAP_SECONDS=600
+# First smoke is bounded. Remove this line only after continuous-run approval.
+# This counts loop iterations, including not_due, not successful windows.
+MAX_CYCLES=2
+# Optional initial bound. Once persisted, a different bound is rejected.
+# OLDEST=1700000000.000000

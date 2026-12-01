@@ -1,0 +1,1 @@
+{"attempted_requests": 4, "dry_run": false, "expect_semantic_stopped": false, "ok": true, "planned_requests": 4, "probe": "runtime", "schema_version": "slacklogger-runtime-probe-v1", "status_codes": {"literal": 200, "me": 200, "semantic": 200, "status": 200}, "successful_checks": 4, "synthetic_only": true, "target_port": 8081, "token_profile": "tde"}

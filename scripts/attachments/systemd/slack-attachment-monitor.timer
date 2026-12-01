@@ -1,0 +1,11 @@
+# 30分ごと。作るだけで、有効化はしない（systemctl --user enable --now は承認後）。
+[Unit]
+Description=Run SlackLogger attachment monitor every 30 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

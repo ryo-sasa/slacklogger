@@ -1,0 +1,26 @@
+# UNDEPLOYED. Copy/review only after all documented gates pass.
+name = "slacklogger"
+main = "worker.mjs"
+compatibility_date = "2026-10-08"
+workers_dev = true
+
+[assets]
+directory = "../../apps/slacklogger/web-ui"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "none"
+html_handling = "none"
+
+[vars]
+PUBLIC_ORIGIN = "https://slacklogger.team-logbook.workers.dev"
+PRIVATE_PROXY_ENABLED = "false"
+# Deliberately unusable. Set to the dedicated Rust entry's fixed origin, not old API/bridge.
+PRIVATE_ORIGIN = "http://rust-web-entry.invalid:8080"
+
+[[vpc_services]]
+binding = "RUST_WEB"
+# Deliberately invalid placeholder, not an account resource ID.
+service_id = "REPLACE_WITH_APPROVED_RUST_WEB_VPC_SERVICE_ID"
+
+[observability]
+enabled = false

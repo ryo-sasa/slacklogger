@@ -1,0 +1,37 @@
+[package]
+name = "slacklogger"
+default-run = "slacklogger"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+archive-auth = { workspace = true }
+archive-core = { workspace = true }
+archive-adapters = { workspace = true }
+archive-sources = { workspace = true }
+archive-objects = { workspace = true }
+async-trait = { workspace = true }
+axum = { workspace = true }
+chrono = { workspace = true }
+clap = { workspace = true }
+futures-util = { version = "0.3", default-features = false }
+http-body-util = { workspace = true }
+libc = "0.2"
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+sqlx = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tower = { workspace = true }
+tower-http = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+age = { workspace = true }
+openidconnect = { workspace = true }
+rand_08 = { package = "rand", version = "0.8" }
+rsa = { version = "0.9", features = ["pem"] }

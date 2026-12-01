@@ -1,0 +1,9 @@
+[Unit]
+Description=SlackLogger attachments: pull the encrypted copy daily
+
+[Timer]
+OnCalendar=*-*-* 07:30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

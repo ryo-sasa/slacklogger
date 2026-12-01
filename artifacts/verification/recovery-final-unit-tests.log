@@ -1,0 +1,18 @@
+test_backup_manifest_verify_and_overwrite_refusal (test_recovery.RecoveryUnitTests.test_backup_manifest_verify_and_overwrite_refusal) ... ok
+test_backup_refuses_a_preexisting_manifest_before_running_tools (test_recovery.RecoveryUnitTests.test_backup_refuses_a_preexisting_manifest_before_running_tools) ... ok
+test_backup_requires_an_explicit_deletion_ledger (test_recovery.RecoveryUnitTests.test_backup_requires_an_explicit_deletion_ledger) ... ok
+test_cli_manifestverify_requires_d0 (test_recovery.RecoveryUnitTests.test_cli_manifestverify_requires_d0) ... SLACKLOGGER_MODE=d0 is required.
+ok
+test_connection_requires_dedicated_pg16_endpoint_and_owner (test_recovery.RecoveryUnitTests.test_connection_requires_dedicated_pg16_endpoint_and_owner) ... ok
+test_ledger_and_quarantine_sql_are_strict_and_body_free (test_recovery.RecoveryUnitTests.test_ledger_and_quarantine_sql_are_strict_and_body_free) ... ok
+test_ledger_rejects_alias_timestamps_and_boolean_versions (test_recovery.RecoveryUnitTests.test_ledger_rejects_alias_timestamps_and_boolean_versions) ... ok
+test_pipeline_failure_cleans_partial_output (test_recovery.RecoveryUnitTests.test_pipeline_failure_cleans_partial_output) ... ok
+test_restore_quarantines_and_reapplies_ledger_without_clean (test_recovery.RecoveryUnitTests.test_restore_quarantines_and_reapplies_ledger_without_clean) ... ok
+test_restore_refuses_missing_or_wrong_key_and_nonempty_target (test_recovery.RecoveryUnitTests.test_restore_refuses_missing_or_wrong_key_and_nonempty_target) ... ok
+test_restore_rejects_pg_restore_process_failure (test_recovery.RecoveryUnitTests.test_restore_rejects_pg_restore_process_failure) ... ok
+test_testkeygen_requires_explicit_synthetic_flag_and_is_private (test_recovery.RecoveryUnitTests.test_testkeygen_requires_explicit_synthetic_flag_and_is_private) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.295s
+
+OK

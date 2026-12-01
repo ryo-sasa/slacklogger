@@ -1,0 +1,22 @@
+[
+  {
+    "row_ordinal": 40,
+    "cells": ["1700000000.000001", "U01SYNTH001", "synthetic parent", "1700000000.000001", null, "F01SYNTH001", "synthetic.txt", "text/plain", 7, "https://invalid.example/never-fetch"]
+  },
+  {
+    "row_ordinal": 41,
+    "cells": ["1700000000.000002", "U01SYNTH002", "synthetic reply", "1700000000.000001", "1700000001.000002", null, null, null, null, null]
+  },
+  {
+    "row_ordinal": 42,
+    "cells": [1700000000.1234567, "U01SYNTH001", "synthetic numeric-ts hold", null, null, null, null, null, null, null]
+  },
+  {
+    "row_ordinal": 43,
+    "cells": ["1700000000.000004", "Synthetic Display Name", "synthetic author hold", null, null, null, null, null, null, null]
+  },
+  {
+    "row_ordinal": 44,
+    "cells": ["1700000000.000005", "U01SYNTH001", "synthetic broken-file hold", null, null, "F01SYNTH002", "../not-a-basename.txt", "text/plain", 4, null]
+  }
+]

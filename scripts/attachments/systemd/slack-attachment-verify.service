@@ -1,0 +1,15 @@
+# blobs の定期検証（読み取り専用）。タイマーのひな形。作るだけで、有効化はしない。
+[Unit]
+Description=SlackLogger blob verification (read-only, sample)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/slack-attachments/code
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=@PYTHON@ %h/slack-attachments/code/verify_blobs.py --root %h/slack-attachments --sample 500
+Nice=19
+IOSchedulingClass=idle
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/slack-attachments

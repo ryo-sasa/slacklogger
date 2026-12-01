@@ -1,0 +1,10 @@
+[Unit]
+Description=Weekly verification of the interim encrypted copy of SlackLogger attachments
+
+[Timer]
+OnCalendar=Sun *-*-* 07:30:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

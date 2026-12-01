@@ -1,0 +1,10 @@
+# 毎日の取得（05:10 ごろ）の後。02:00 の DB のダンプと重ねない。
+[Unit]
+Description=SlackLogger attachments: encrypt, send and import daily
+
+[Timer]
+OnCalendar=*-*-* 06:30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

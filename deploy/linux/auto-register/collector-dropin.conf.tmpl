@@ -1,0 +1,6 @@
+# 自動登録（収集）の drop-in の雛形。WSL の ~/auto-register が 60-auto-gen-NNNN.conf として配置する。
+# 手で編集しない。<HOME> は導入時に実際のホームへ置き換える（sed）。
+# 収集の本体（バンドル）を変えたら、この雛形も同じバンドルに合わせて直す。
+[Service]
+ExecStart=
+ExecStart=<HOME>/slacklogger-collector-runtime-a0774f0f77bb/bin/slacklogger slack-collect-public --plan {PLAN_PATH} --plan-sha256 {PLAN_SHA256} --windows {WINDOWS_PATH} --windows-sha256 {WINDOWS_SHA256}

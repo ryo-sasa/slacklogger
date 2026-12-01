@@ -1,0 +1,28 @@
+# NOT INSTALLED. Stage a separately verified pinned cloudflared binary. Only the
+# dedicated 8086 VPC/ingress may use this connector; never place token values
+# in a unit, argv, release manifest, or this repository. Verify this CLI against
+# the separately pinned cloudflared release before use.
+[Unit]
+Description=SlackLogger workspace HTTPS connector (%i)
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/slacklogger/workspace/releases/%i
+ExecStartPre=/usr/bin/sha256sum --check --status /srv/slacklogger/workspace/releases/%i/binaries.sha256
+ExecStart=/srv/slacklogger/workspace/releases/%i/bin/cloudflared --no-autoupdate tunnel run --token-file /srv/slacklogger/workspace/private/tunnel.token
+Restart=on-failure
+RestartSec=60s
+TimeoutStopSec=20s
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+LimitCORE=0
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=64
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=default.target

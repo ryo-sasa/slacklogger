@@ -1,0 +1,12 @@
+{
+  "slacklogger-api-dev": {
+    "active": true,
+    "binary_sha256": "ac6935d59ed0d82f760f35a431fb1c0f9f3f3ff4d93a9a070901d5259d900cd2",
+    "owner_test_credentials_absent": true
+  },
+  "slacklogger-api-tde-lab": {
+    "active": true,
+    "binary_sha256": "ac6935d59ed0d82f760f35a431fb1c0f9f3f3ff4d93a9a070901d5259d900cd2",
+    "owner_test_credentials_absent": true
+  }
+}

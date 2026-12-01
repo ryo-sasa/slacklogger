@@ -1,0 +1,20 @@
+[
+  {
+    "path": "/status",
+    "mode": null,
+    "http": 200,
+    "semantic_ready": false
+  },
+  {
+    "path": "/search",
+    "mode": "semantic",
+    "http": 503,
+    "semantic_ready": null
+  },
+  {
+    "path": "/search",
+    "mode": "literal",
+    "http": 200,
+    "semantic_ready": null
+  }
+]

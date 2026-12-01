@@ -1,0 +1,34 @@
+{
+  "before": {
+    "slacklogger-api-tde-lab.service": {
+      "NRestarts": "0",
+      "MemoryCurrent": "1540096",
+      "MemoryPeak": "2355200",
+      "CPUUsageNSec": "54699000",
+      "ActiveState": "active"
+    },
+    "slacklogger-embedding-dev.service": {
+      "NRestarts": "0",
+      "MemoryCurrent": "868347904",
+      "MemoryPeak": "1194590208",
+      "CPUUsageNSec": "3004647000",
+      "ActiveState": "active"
+    }
+  },
+  "after": {
+    "slacklogger-api-tde-lab.service": {
+      "NRestarts": "0",
+      "MemoryCurrent": "3944448",
+      "MemoryPeak": "4247552",
+      "CPUUsageNSec": "963052000",
+      "ActiveState": "active"
+    },
+    "slacklogger-embedding-dev.service": {
+      "NRestarts": "0",
+      "MemoryCurrent": "870285312",
+      "MemoryPeak": "1194590208",
+      "CPUUsageNSec": "4053097000",
+      "ActiveState": "active"
+    }
+  }
+}

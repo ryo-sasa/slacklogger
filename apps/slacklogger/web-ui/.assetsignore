@@ -1,0 +1,10 @@
+# Gitignore-compatible upload allowlist: everything else (including tests,
+# dotfiles, credentials, source maps and private directories) stays local.
+**
+!/index.html
+!/app.js
+!/style.css
+!/slack-mrkdwn.js
+!/emoji-data.js
+!/robots.txt
+!/favicon.svg

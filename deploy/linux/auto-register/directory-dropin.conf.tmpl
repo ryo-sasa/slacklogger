@@ -1,0 +1,7 @@
+# 自動登録（directory 設定）の drop-in の雛形。WSL の ~/auto-register が user unit の drop-in として配置する。
+# <HOME> は導入時に実際のホームへ置き換える（sed）。
+# 設定ファイルの SHA-256 は記録用。この版のバイナリは --config のパスだけを読む。
+# settings-sha256: {SETTINGS_SHA256}
+[Service]
+ExecStart=
+ExecStart=/usr/bin/env -i PATH=/usr/bin:/bin HOME=<HOME> <HOME>/slacklogger-multi-runtime-886dcdf1b174/bin/slacklogger-directory --config {SETTINGS_PATH} run

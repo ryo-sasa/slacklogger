@@ -1,0 +1,32 @@
+[
+  {
+    "type": "message",
+    "user": "U_SYN_IMPORT",
+    "text": "synthetic import parent",
+    "ts": "1700000100.000001",
+    "thread_ts": "1700000100.000001"
+  },
+  {
+    "type": "message",
+    "user": "U_SYN_IMPORT",
+    "text": "synthetic import reply",
+    "ts": "1700000100.000002",
+    "thread_ts": "1700000100.000001"
+  },
+  {
+    "type": "message",
+    "subtype": "bot_message",
+    "bot_id": "B_SYN_IMPORT",
+    "text": "synthetic bot attachment",
+    "ts": "1700000100.000003",
+    "files": [
+      {
+        "id": "F_SYN_IMPORT",
+        "name": "synthetic-report.txt",
+        "mimetype": "text/plain",
+        "size": 32,
+        "url_private_download": "https://synthetic.invalid/never-fetch"
+      }
+    ]
+  }
+]

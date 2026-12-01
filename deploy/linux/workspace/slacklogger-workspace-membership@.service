@@ -1,0 +1,26 @@
+# NOT INSTALLED. User-manager template. Never re-enable the old membership writer.
+[Unit]
+Description=SlackLogger workspace membership (%i)
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/slacklogger/workspace/releases/%i
+ExecStartPre=/usr/bin/sha256sum --check --status /srv/slacklogger/workspace/releases/%i/binaries.sha256
+ExecStartPre=/srv/slacklogger/workspace/releases/%i/bin/slacklogger-membership --config /srv/slacklogger/workspace/config/%i/membership.json check
+ExecStart=/srv/slacklogger/workspace/releases/%i/bin/slacklogger-membership --config /srv/slacklogger/workspace/config/%i/membership.json run
+Restart=on-failure
+RestartSec=60s
+TimeoutStopSec=20s
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+LimitCORE=0
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=64
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#3B263F">
+    <title>SlackLogger｜閲覧専用アーカイブ</title>
+    <link rel="stylesheet" href="/style.css">
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent">調査画面へ移動</a>
+
+    <header class="masthead">
+      <div class="brand-lockup">
+        <span class="brand-stamp" aria-hidden="true">SL</span>
+        <div>
+          <p class="brand-name">SlackLogger</p>
+          <p class="brand-caption">閲覧専用アーカイブ</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="openNavigation" class="mobile-control icon-button" type="button" aria-controls="navigationPane" aria-expanded="false">チャンネル</button>
+        <button id="openDetails" class="mobile-control icon-button" type="button" aria-controls="detailPane" aria-expanded="false">スレッド・状態</button>
+        <p class="runtime-label">ローカル閲覧用</p>
+      </div>
+    </header>
+
+    <div class="readiness-band" role="note" aria-label="検証範囲">
+      <strong>D0・合成データのみ</strong>
+      <span>G05 未合格</span>
+      <span class="readiness-no-go">R0 NO-GO</span>
+    </div>
+
+    <section class="session-bar" aria-labelledby="sessionHeading">
+      <div class="session-intro">
+        <p class="eyebrow">ローカル検証</p>
+        <h1 id="sessionHeading">認証セッション</h1>
+        <p id="principalName" class="principal-name">未認証</p>
+      </div>
+      <div class="session-controls">
+        <div class="control-group profile-control">
+          <label for="profileSelect">検証利用者</label>
+          <select id="profileSelect" autocomplete="off">
+            <option value="a">利用者 A</option>
+            <option value="b">利用者 B</option>
+          </select>
+        </div>
+        <div class="control-group file-control">
+          <label for="tokenFile">ローカル token ファイル</label>
+          <input id="tokenFile" type="file" accept=".token,.txt,text/plain">
+        </div>
+        <button id="clearToken" class="button button-quiet" type="button" disabled>全tokenを解除</button>
+      </div>
+      <p id="authStatus" class="session-status" role="status" aria-live="polite">
+        選択中の利用者の token ファイルを読み込んでください。値はこのタブのメモリだけに保持します。
+      </p>
+    </section>
+
+    <main id="mainContent" class="app-grid" tabindex="-1">
+      <aside id="navigationPane" class="pane navigation-pane" aria-label="閲覧範囲">
+        <button id="closeNavigation" class="mobile-control icon-button" type="button">チャンネルを閉じる</button>
+        <section class="navigation-section" aria-labelledby="workspaceHeading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">閲覧できる範囲</p>
+              <h2 id="workspaceHeading">ワークスペース</h2>
+            </div>
+            <span id="workspaceCount" class="count-mark">—</span>
+          </div>
+          <div id="workspaceList" class="choice-list" aria-label="ワークスペース一覧">
+            <p class="quiet-empty">認証後に一覧を表示します。</p>
+          </div>
+        </section>
+
+        <section class="navigation-section channel-section" aria-labelledby="channelHeading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">選択した範囲内</p>
+              <h2 id="channelHeading">チャンネル</h2>
+            </div>
+            <span id="channelCount" class="count-mark">—</span>
+          </div>
+          <div id="channelList" class="choice-list" aria-label="チャンネル一覧">
+            <p class="quiet-empty">ワークスペースを選択してください。</p>
+          </div>
+          <p id="channelStatus" class="status-message channel-status" role="status" aria-live="polite"></p>
+          <button id="moreChannels" class="text-button" type="button" hidden>次のチャンネルを読み込む</button>
+        </section>
+        <p class="navigation-footnote">一覧と件数は、現在の利用者に許可された範囲だけを表示します。</p>
+      </aside>
+
+      <section class="pane investigation-pane" aria-labelledby="mainTitle">
+        <div class="archive-proposal" role="note">
+          <strong>取得設定案</strong><span>5分間隔 · 初回1か月 · 重複10分</span>
+          <small>実行中の設定ではありません。収集状況・最終同期は監視API未提供のため表示できません。</small>
+        </div>
+        <div class="pane-title-row">
+          <div>
+            <p class="eyebrow">保存済みメッセージ · 閲覧専用</p>
+            <h2 id="mainTitle" tabindex="-1">チャンネルを選択してください</h2>
+          </div>
+          <div class="result-actions">
+            <button id="backToTimeline" class="button button-quiet" type="button" hidden>チャンネルへ戻る</button>
+            <button id="refreshResults" class="button button-quiet" type="button" disabled>先頭から再読込</button>
+          </div>
+        </div>
+
+        <form id="searchForm" class="search-form" method="post" action="/">
+          <div class="search-query-field">
+            <label for="searchQuery">本文を検索</label>
+            <input
+              id="searchQuery"
+              name="query"
+              type="search"
+              maxlength="2000"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              aria-describedby="searchHint"
+              placeholder="検索語を入力"
+            >
+          </div>
+          <details id="searchFilters" class="search-filters">
+            <summary>検索条件・期間</summary>
+            <div class="search-filter-fields">
+              <div class="search-options">
+                <div class="control-group">
+                  <label for="searchMode">検索方式</label>
+                  <select id="searchMode" name="mode">
+                    <option value="literal">文字列</option>
+                    <option value="semantic">意味</option>
+                  </select>
+                </div>
+                <label class="check-control" for="channelOnly">
+                  <input id="channelOnly" type="checkbox" disabled>
+                  <span>選択中チャンネルに限定</span>
+                </label>
+              </div>
+              <fieldset class="date-filter">
+                <legend>期間（端末時刻で入力、終了時刻は含まない）</legend>
+                <div class="date-fields">
+                  <div class="control-group">
+                    <label for="fromTime">開始</label>
+                    <input id="fromTime" type="datetime-local" autocomplete="off">
+                  </div>
+                  <span class="date-separator" aria-hidden="true">〜</span>
+                  <div class="control-group">
+                    <label for="toTime">終了</label>
+                    <input id="toTime" type="datetime-local" autocomplete="off">
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </details>
+          <div class="search-submit-row">
+            <p id="searchHint" class="search-hint">検索語は URL ではなく、認証付きリクエスト本文で送信します。</p>
+            <button class="button button-primary" type="submit">検索する</button>
+          </div>
+        </form>
+
+        <div class="results-heading">
+          <p id="resultsMeta" class="results-meta" role="status" aria-live="polite">表示するチャンネルを選んでください。</p>
+          <p id="resultOrder" class="sort-note">新しい順 · 表示は端末時刻</p>
+        </div>
+        <div id="messageList" class="message-list" aria-label="メッセージ一覧">
+          <p class="quiet-empty">認証後、閲覧可能なチャンネルを選択します。</p>
+        </div>
+        <button id="moreResults" class="button button-quiet more-results" type="button" hidden>次のページ</button>
+      </section>
+
+      <aside id="detailPane" class="pane detail-pane" aria-label="スレッドとアーカイブ状態">
+        <section class="thread-section" aria-labelledby="threadHeading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">メッセージと返信</p>
+              <h2 id="threadHeading">スレッド</h2>
+            </div>
+            <div class="thread-controls">
+              <span id="threadCount" class="count-mark">—</span>
+              <button id="closeThread" class="icon-button" type="button" aria-label="スレッドを閉じる">閉じる</button>
+            </div>
+          </div>
+          <p id="threadContext" class="thread-context">保存済みの親投稿と返信を確認できます。</p>
+          <div id="threadView" class="thread-view" aria-label="選択したメッセージのスレッド">
+            <p class="quiet-empty">メッセージの「スレッドを見る」から開きます。</p>
+          </div>
+          <button id="moreReplies" class="text-button" type="button" hidden>次の返信を読み込む</button>
+        </section>
+
+        <section class="status-section" aria-labelledby="archiveStatusHeading">
+          <div class="section-heading status-heading">
+            <div>
+              <p class="eyebrow">選択中ワークスペース</p>
+              <h2 id="archiveStatusHeading">アーカイブ状態</h2>
+            </div>
+            <button id="refreshStatus" class="icon-button" type="button" aria-label="アーカイブ状態を更新" disabled>更新</button>
+          </div>
+          <p id="statusMessage" class="status-message" role="status" aria-live="polite">未取得</p>
+          <dl id="statusDetails" class="status-details">
+            <div><dt>チャンネル</dt><dd id="statusChannels">—</dd></div>
+            <div><dt>メッセージ</dt><dd id="statusMessages">—</dd></div>
+            <div><dt>アーカイブ処理待ち</dt><dd id="statusJobs">—</dd></div>
+            <div><dt>検索機能</dt><dd id="statusSearch">—</dd></div>
+          </dl>
+          <p class="status-footnote">D0 の合成検証状態です。本番対応や実データの準備状況を示しません。</p>
+          <p class="status-footnote">収集の稼働・成功・失敗・最終同期は取得できません。ここにある件数は収集の完全性を保証しません。</p>
+        </section>
+      </aside>
+    </main>
+    <button id="drawerScrim" class="drawer-scrim" type="button" tabindex="-1" aria-hidden="true" hidden></button>
+
+    <footer class="source-footer">
+      <span>SlackLogger / API v1</span>
+      <span>表示内容は現在の認証・チャンネル権限に従います</span>
+    </footer>
+  </body>
+</html>

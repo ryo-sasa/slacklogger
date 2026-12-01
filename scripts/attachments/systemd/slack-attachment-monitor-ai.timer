@@ -1,0 +1,11 @@
+# 1時間ごと。作るだけで、有効化はしない（Claude Code のログイン後に、承認を得てから有効化する）。
+[Unit]
+Description=Run SlackLogger attachment monitor AI advisor hourly
+
+[Timer]
+OnBootSec=15min
+OnUnitActiveSec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target
