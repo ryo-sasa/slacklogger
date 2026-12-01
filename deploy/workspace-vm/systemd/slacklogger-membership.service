@@ -1,0 +1,24 @@
+[Unit]
+Description=SlackLogger 参加情報の同期（membership）
+Wants=postgresql@17-slacklogger.service
+After=network-online.target postgresql@17-slacklogger.service
+
+[Service]
+Type=simple
+User=slacklogger
+Group=slacklogger
+WorkingDirectory=/var/lib/slacklogger
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/slacklogger
+LimitCORE=0
+
+ExecStart=/var/lib/slacklogger/bin/slacklogger-membership --config /var/lib/slacklogger/config/membership.json run
+Restart=on-failure
+RestartSec=300s
+
+[Install]
+WantedBy=multi-user.target

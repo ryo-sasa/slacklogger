@@ -1,0 +1,24 @@
+[Unit]
+Description=SlackLogger Web（閲覧と検索）
+Wants=postgresql@17-slacklogger.service
+After=network-online.target postgresql@17-slacklogger.service
+
+[Service]
+Type=simple
+User=slacklogger
+Group=slacklogger
+WorkingDirectory=/var/lib/slacklogger
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/slacklogger
+LimitCORE=0
+ExecStartPre=/var/lib/slacklogger/bin/slacklogger-web --config /var/lib/slacklogger/config/web.json check
+ExecStart=/var/lib/slacklogger/bin/slacklogger-web --config /var/lib/slacklogger/config/web.json serve
+Restart=on-failure
+RestartSec=30s
+
+[Install]
+WantedBy=multi-user.target

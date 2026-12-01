@@ -1,0 +1,25 @@
+[Unit]
+Description=SlackLogger 収集（公開・非公開チャンネル）
+Wants=postgresql@17-slacklogger.service
+After=network-online.target postgresql@17-slacklogger.service
+
+[Service]
+Type=simple
+User=slacklogger
+Group=slacklogger
+WorkingDirectory=/var/lib/slacklogger
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/slacklogger
+LimitCORE=0
+EnvironmentFile=/var/lib/slacklogger/config/public/public-collector.env
+EnvironmentFile=/var/lib/slacklogger/config/public/collector-args.env
+ExecStart=/var/lib/slacklogger/bin/slacklogger slack-collect-public --plan ${PLAN} --plan-sha256 ${PLAN_SHA256} --windows ${WINDOWS} --windows-sha256 ${WINDOWS_SHA256}
+Restart=on-failure
+RestartSec=300s
+
+[Install]
+WantedBy=multi-user.target

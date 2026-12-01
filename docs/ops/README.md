@@ -36,6 +36,7 @@
 | `staged-rollout-runbook.md` | 段階展開の一般手順 |
 | `wsl-source-sync.md` | NixOS のソースを 06PC の WSL へ送る（git archive、git bundle） |
 | `nixos-dev-setup.md` | NixOS 機（ソースの正本、開発シェル、ssh、運用の道具） |
+| `new-workspace-vm.md` | 別のワークスペースを、クラウドの VM 1 台（Percona PostgreSQL 17＋pg_tde、Caddy）で新しく動かす |
 
 ## 収集
 

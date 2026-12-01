@@ -1,0 +1,24 @@
+[Unit]
+Description=SlackLogger 利用者登録（directory）
+Wants=postgresql@17-slacklogger.service
+After=network-online.target postgresql@17-slacklogger.service
+
+[Service]
+Type=simple
+User=slacklogger
+Group=slacklogger
+WorkingDirectory=/var/lib/slacklogger
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/slacklogger
+LimitCORE=0
+
+ExecStart=/var/lib/slacklogger/bin/slacklogger-directory --config /var/lib/slacklogger/config/directory.json run
+Restart=on-failure
+RestartSec=300s
+
+[Install]
+WantedBy=multi-user.target
