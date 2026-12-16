@@ -1,0 +1,7 @@
+# /etc/caddy/Caddyfile の例。YOUR-HOST を、web.json の public_origin と同じホスト名に置き換える。
+# 独自ドメインが無い場合は、VM の固定 IP から作る名前（例: 203-0-113-5.sslip.io）でも
+# Let's Encrypt の証明書を取れる。Caddy が 80・443 番で証明書を自動で取得・更新する。
+YOUR-HOST {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8086
+}

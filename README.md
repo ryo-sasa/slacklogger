@@ -20,6 +20,8 @@ Slack のログを収集・保存し、Slack アカウントでログインし�
 4. [今後の計画](docs/plan/roadmap.md)。
 5. 作業の規則：[AGENTS.md](AGENTS.md)。
 
+別のワークスペースを新しく動かす手順は [新しいワークスペースを VM で動かす](docs/ops/new-workspace-vm.md)。
+
 ## 開発と本番の場所
 
 | 場所 | 役割 |

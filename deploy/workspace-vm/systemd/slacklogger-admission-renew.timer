@@ -1,0 +1,10 @@
+[Unit]
+Description=SlackLogger 収集の許可（admission）を毎日確かめて延ばす
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
